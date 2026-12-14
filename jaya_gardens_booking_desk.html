@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#173b35">
+<title>Jaya Gardens Booking Desk</title>
+<style>
+:root{--ink:#172b28;--muted:#667873;--green:#173b35;--green2:#24594e;--gold:#d6a84f;--bg:#f3f6f4;--line:#dce5e0;--white:#fff;--red:#b54747}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(120deg,var(--green),#286052);color:white;padding:24px max(18px,calc((100% - 1120px)/2));}
+header h1{margin:0;font-size:clamp(22px,4vw,30px)}header p{margin:5px 0 0;color:#d8e8e1}
+main{max-width:1120px;margin:22px auto;padding:0 16px 40px}.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.tab{border:1px solid var(--line);background:white;color:var(--green);padding:10px 16px;border-radius:10px;font-weight:650;cursor:pointer}
+.tab.active{background:var(--green);color:white;border-color:var(--green)}
+.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:16px;box-shadow:0 5px 18px #173b3509}
+h2{font-size:19px;margin:0 0 16px}h3{font-size:16px;margin:18px 0 10px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.field{min-width:0}.field.full{grid-column:1/-1}label{display:block;font-weight:650;margin:0 0 6px}
+input,select{width:100%;min-height:44px;border:1px solid #cbd8d1;border-radius:9px;padding:10px 11px;background:white;color:var(--ink);font:inherit}
+input:focus,select:focus{outline:3px solid #d6e9e1;border-color:var(--green2)}
+small,.hint{color:var(--muted);font-size:12px}.required{color:var(--red)}
+.checks{display:flex;flex-wrap:wrap;gap:9px}.check{display:flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:9px;padding:9px 11px;font-weight:500}.check input{width:18px;min-height:18px;margin:0;accent-color:var(--green)}
+.summary{background:#f2f7f4;border:1px solid #d9e8df;border-radius:12px;padding:14px}
+.moneyline{display:flex;justify-content:space-between;gap:12px;padding:5px 0}.moneyline.total{border-top:1px solid #cbd8d1;margin-top:8px;padding-top:11px;font-weight:800;font-size:18px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+button.primary,button.secondary,button.danger{border:0;border-radius:10px;padding:11px 17px;font:inherit;font-weight:700;cursor:pointer}
+.primary{background:var(--green);color:white}.secondary{background:#eaf1ed;color:var(--green)}.danger{background:#fff0f0;color:var(--red)}
+.notice{padding:11px 13px;border-radius:10px;background:#fff8e8;color:#71551b;margin:10px 0;font-size:13px}
+.hidden{display:none!important}.booking-list{display:grid;gap:9px}.booking-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px;border:1px solid var(--line);border-radius:10px}
+.booking-item button{white-space:nowrap}.status{font-size:12px;font-weight:750;padding:4px 8px;border-radius:20px;background:#fff2d9;color:#805c15}.status.paid{background:#e5f5eb;color:#21623a}
+#reportContent{font-size:14px}.report-head{border-bottom:2px solid var(--green);padding-bottom:12px;margin-bottom:12px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:10px 16px 26px}
+@media(max-width:650px){.grid{grid-template-columns:1fr}.field.full{grid-column:auto}.panel{padding:15px}main{padding:0 11px 30px}.booking-item{align-items:flex-start;flex-direction:column}.tabs{display:grid;grid-template-columns:1fr 1fr}.tab{padding:10px 8px}}
+@media print{header,.tabs,.no-print,footer{display:none!important}body{background:white}.panel{box-shadow:none;border:0;padding:0}main{max-width:none;margin:0;padding:0}.report-head{margin-top:0}}
+</style>
+</head>
+<body>
+<header><h1>Jaya Gardens Booking Desk</h1><p>Bookings · Payments · Hall revenue · Expense summary</p></header>
+<main>
+<div class="tabs no-print">
+<button class="tab active" data-tab="booking">New / Edit Booking</button>
+<button class="tab" data-tab="search">Find Booking</button>
+<button class="tab" data-tab="report">Financial Report</button>
+<button class="tab" data-tab="backup">Backup & Restore</button>
+</div>
+
+<section id="booking" class="tab-panel">
+<form id="bookingForm" class="panel">
+<h2>Booking details</h2>
+<input type="hidden" id="bookingId">
+<div class="grid">
+<div class="field"><label for="eventTiming">Event Timing <span class="required">*</span></label><select id="eventTiming" required><option value="">Select event timing</option><option value="day">Day Event</option><option value="night">Night Event</option><option value="full">Full Day Event</option></select></div>
+<div class="field"><label for="eventDate">Event Date <span class="required">*</span></label><input id="eventDate" type="date" required></div>
+<div class="field"><label for="eventType">Event type <span class="required">*</span></label><select id="eventType" required><option value="">Select event type</option><option>Marriage</option><option>Birthday Party</option><option>Half Saree Function</option><option>Others</option></select></div>
+<div class="field"><label for="guests">Number of guests <span class="required">*</span></label><input id="guests" type="number" min="1" step="1" inputmode="numeric" placeholder="e.g. 300" required></div>
+<div class="field full"><label>Rent / areas <span class="required">*</span></label><div class="checks">
+<label class="check"><input type="checkbox" name="area" value="main"> Main Hall</label>
+<label class="check"><input type="checkbox" name="area" value="mini"> Mini Hall</label>
+<label class="check"><input type="checkbox" name="area" value="garden"> Garden Area</label>
+</div><small>Rent is calculated automatically from the selected areas and Event Timing.</small><div class="grid" style="grid-template-columns:1fr 1fr;gap:8px;margin-top:10px"><div><label for="rentAmount">Rent amount (₹)</label><input id="rentAmount" type="number" value="0" readonly aria-readonly="true" style="background:#f0f3f1"></div><div><label for="negotiatedAmount">Negotiated amount (₹)</label><input id="negotiatedAmount" type="number" min="0" step="1" inputmode="numeric" value="0"><small>Optional · allowed range: 50%–150% of rent</small></div></div></div>
+<div class="field"><label for="cleaning">Cleaning & security charges (₹) <span class="required">*</span></label><input id="cleaning" type="number" min="0" step="1" inputmode="numeric" value="0" required></div>
+<div class="field"><label for="water">Mineral water for cooking (₹) <small>Optional</small></label><input id="water" type="number" min="0" step="1" inputmode="numeric" value="0"></div>
+<div class="field"><label>Electricity <span class="required">*</span></label><div class="grid" style="grid-template-columns:1fr 1fr;gap:8px"><div><small>No. of units</small><input id="units" type="number" min="0" step="1" inputmode="numeric" value="0"></div><div><small>Rate per unit (₹)</small><input id="unitRate" type="number" min="0" step="1" inputmode="numeric" value="25"></div></div><small>Total electricity amount: <strong id="electricityAmount">₹0</strong></small></div>
+<div class="field"><label>Generator <small>Optional · only during power cuts</small></label><div class="grid" style="grid-template-columns:1fr 1fr;gap:8px"><div><small>No. of hours</small><input id="generator" type="number" min="0" step="0.25" inputmode="decimal" value="0"></div><div><small>Rate per hour (₹)</small><input id="generatorRate" type="number" min="0" step="1" inputmode="numeric" value="4000"></div></div><small>Use 0.25-hour increments for 15-minute intervals. Total generator amount: <strong id="generatorAmount">₹0</strong></small></div>
+<div class="field"><label>Sofa set on dais <small>Optional</small></label><div class="grid" style="grid-template-columns:1fr 1fr;gap:8px"><div><small>Quantity</small><input id="sofa" type="number" min="0" step="1" inputmode="numeric" value="0"></div><div><small>Rate per sofa set (₹)</small><input id="sofaRate" type="number" min="0" step="1" inputmode="numeric" value="2500"></div></div><small>Total sofa amount: <strong id="sofaAmount">₹2,500</strong></small></div>
+<div class="field"><label>Mic set <small>Optional</small></label><div class="grid" style="grid-template-columns:1fr 1fr;gap:8px"><div><small>Quantity</small><input id="mic" type="number" min="0" step="1" inputmode="numeric" value="0"></div><div><small>Rate per mic set (₹)</small><input id="micRate" type="number" min="0" step="1" inputmode="numeric" value="2500"></div></div><small>Total mic amount: <strong id="micAmount">₹2,500</strong></small></div>
+<div class="field full"><label>Rooms <small>Optional · select required rooms</small></label><div class="checks">
+<label class="check"><input type="checkbox" name="room" value="bhk"> 3 BHK · ₹8,000/day</label>
+<label class="check"><input type="checkbox" name="room" value="r1"> Single Room 1 · ₹1,000/day</label>
+<label class="check"><input type="checkbox" name="room" value="r2"> Single Room 2 · ₹1,000/day</label>
+<label class="check"><input type="checkbox" name="room" value="r3"> Single Room 3 · ₹1,000/day</label>
+<label class="check"><input type="checkbox" name="room" value="r4"> Single Room 4 · ₹1,000/day</label>
+</div><small>Room charges are calculated per calendar day touched by the booking, including both start and end dates.</small></div>
+<div class="field"><label for="advance">Advance payment (₹) <span class="required">*</span></label><input id="advance" type="number" min="0" step="1" inputmode="numeric" value="0" required></div>
+<div class="field"><label for="expenses">Function hall expenses (total ₹) <span class="required">*</span></label><input id="expenses" type="number" min="0" step="1" inputmode="numeric" value="0" required><small>Auto-calculated: cleaning & security + mineral water + electricity + generator. You can edit this amount if needed.</small></div>
+<div class="field full"><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><label class="check" style="margin:0"><input id="finalPaid" type="checkbox"> Final payment received</label><input id="finalReceivedAmount" type="number" min="0" step="1" inputmode="numeric" value="0" class="hidden" aria-label="Final amount received" style="max-width:220px"></div><small>When checked, enter or adjust the final amount received. It will be used in the Total received amount.</small></div>
+<div class="field full"><label for="notes">Notes <small>Optional</small></label><input id="notes" type="text" placeholder="Customer name, contact, special instructions, etc."></div>
+</div>
+<h3>Live amount summary</h3>
+<div class="summary" id="liveSummary"></div>
+<div class="actions no-print">
+<button class="primary" type="submit">Save Booking</button>
+<button class="secondary" type="button" id="newBtn">Clear / New Booking</button>
+<button class="secondary" type="button" id="printBtn">Print Booking</button>
+</div>
+<div id="formMessage" role="status" aria-live="polite"></div>
+</form>
+</section>
+
+<section id="search" class="tab-panel hidden">
+<div class="panel">
+<h2>Find bookings by event date</h2>
+<div class="grid"><div class="field"><label for="searchDate">Select event date</label><input type="date" id="searchDate"></div></div>
+<div id="searchResults" class="booking-list" style="margin-top:14px"></div>
+</div>
+</section>
+
+<section id="report" class="tab-panel hidden">
+<div class="panel">
+<div class="no-print"><h2>Financial report</h2><div class="grid"><div class="field"><label for="reportDate">Choose event date</label><input type="date" id="reportDate"></div></div><div class="actions"><button class="primary" id="makeReport">Generate report</button><button class="secondary" id="printReport">Print report</button></div></div>
+<div id="reportContent"><p class="hint">Choose a date and generate the report.</p></div>
+</div>
+</section>
+
+<section id="backup" class="tab-panel hidden">
+<div class="panel">
+<h2>Backup & restore</h2>
+<p>Bookings are stored in this browser on this device. Export a backup regularly, especially before clearing browser data or changing devices.</p>
+<div class="actions"><button class="primary" id="exportBtn">Download backup (JSON)</button><label class="secondary" style="display:inline-flex;align-items:center;cursor:pointer">Restore backup <input id="importFile" type="file" accept="application/json" style="display:none"></label></div>
+<div class="notice">Local storage does not automatically synchronize between phones, computers or different browsers. Keep a backup if you need to move your records.</div>
+</div>
+</section>
+</main>
+<footer>Jaya Gardens Booking Desk · Data stays in this browser unless you export it.</footer>
+<script>
+const KEY='functionHallBookings_v1';
+const $=id=>document.getElementById(id);
+const fmt=n=>'₹'+Number(n||0).toLocaleString('en-IN',{maximumFractionDigits:0});
+const val=id=>Number($(id).value||0);
+const dateOnly=s=>s?s.slice(0,10):'';
+const bookingDate=b=>b.eventDate||dateOnly(b.from||'');
+const allBookings=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}};
+const saveAll=a=>localStorage.setItem(KEY,JSON.stringify(a));
+const areaNames={main:'Main Hall',mini:'Mini Hall',garden:'Garden Area'};
+const roomNames={bhk:'3 BHK',r1:'Single Room 1',r2:'Single Room 2',r3:'Single Room 3',r4:'Single Room 4'};
+function selected(name){return [...document.querySelectorAll(`input[name="${name}"]:checked`)].map(x=>x.value)}
+function daysBetween(a,b){const start=new Date(a),end=new Date(b);return Math.max(1,Math.ceil((Date.UTC(end.getFullYear(),end.getMonth(),end.getDate())-Date.UTC(start.getFullYear(),start.getMonth(),start.getDate()))/86400000)+1)}
+function suggestedRent(areas,timing){
+ let amount=0, lines=[];
+ const hasMain=areas.includes('main'), hasMini=areas.includes('mini'), hasGarden=areas.includes('garden');
+ // When Main Hall and Mini Hall are both selected, they are treated as one combined hall package.
+ if(hasMain||hasMini){
+   let rate=0, label='';
+   if(hasMain){
+     rate=timing==='day'?60000:timing==='night'?120000:timing==='full'?180000:0;
+     label=hasMini?'Main Hall + Mini Hall':'Main Hall';
+   } else {
+     rate=timing==='day'?40000:timing==='night'?120000:timing==='full'?160000:0;
+     label='Mini Hall only';
+   }
+   amount+=rate;lines.push([label+' ('+(timing==='day'?'Day':timing==='night'?'Night':timing==='full'?'Full Day':'Timing not selected')+')',rate]);
+ }
+ if(hasGarden){amount+=10000;lines.push(['Garden Area',10000]);}
+ return {amount,lines};
+}
+function syncSuggestedRent(){
+ const suggested=suggestedRent(selected('area'),$('eventTiming').value).amount;
+ $('rentAmount').value=suggested;
+}
+function calculate(){
+ const eventDate=$('eventDate').value, areas=selected('area'), rooms=selected('room');
+ const timing=$('eventTiming').value;
+ const baseRent=val('rentAmount');
+ const negotiatedAmount=val('negotiatedAmount');
+ const rentValue=negotiatedAmount>0?negotiatedAmount:baseRent;
+ let rentLines=suggestedRent(areas,timing).lines;
+ const days=eventDate?1:1;
+ rooms.forEach(r=>{let rate=r==='bhk'?8000:1000;let amount=rate*days;rentLines.push([roomNames[r]+' × '+days+' day(s)',amount])});
+ const electricity=val('units')*val('unitRate');
+ const generatorAmount=val('generator')*val('generatorRate');
+ const sofaAmount=val('sofa')*val('sofaRate');
+ const micAmount=val('mic')*val('micRate');
+ const extras=[['Cleaning & security',val('cleaning')],['Mineral water',val('water')],['Electricity ('+val('units')+' units × '+fmt(val('unitRate'))+')',electricity],['Generator ('+val('generator')+' hours × '+fmt(val('generatorRate'))+')',generatorAmount],['Sofa set ('+val('sofa')+' × '+fmt(val('sofaRate'))+')',sofaAmount],['Mic set ('+val('mic')+' × '+fmt(val('micRate'))+')',micAmount]];
+ const roomTotal=rentLines.filter(x=>x[0].includes('day(s)')).reduce((sum,x)=>sum+x[1],0);
+ const total=rentValue+roomTotal+extras.reduce((sum,x)=>sum+x[1],0);
+ const advance=val('advance'),balance=Math.max(0,total-advance);
+ const finalPaid=$('finalPaid').checked;
+ const finalReceivedAmount=val('finalReceivedAmount');
+ const received=finalPaid?finalReceivedAmount:Math.min(advance,total);
+ return {rentLines,extras,days,rent:rentValue,baseRent,negotiatedAmount,total,advance,balance,received,finalReceivedAmount,expenses:val('expenses'),net:received-val('expenses'),areas,rooms,timing,electricity,generatorAmount,sofaAmount,micAmount};
+}
+function renderSummary(){
+ const c=calculate();
+ $('finalReceivedAmount').classList.toggle('hidden',!$('finalPaid').checked);
+ $('electricityAmount').textContent=fmt(c.electricity);
+ $('generatorAmount').textContent=fmt(c.generatorAmount);
+ $('sofaAmount').textContent=fmt(c.sofaAmount);
+ $('micAmount').textContent=fmt(c.micAmount);
+ const hallLines=c.rentLines.filter(x=>!x[0].includes('day(s)'));
+ const roomLines=c.rentLines.filter(x=>x[0].includes('day(s)'));
+ const areaRows=[...hallLines,...roomLines].map(x=>`<div class="moneyline"><span>${x[0]}</span><strong>${fmt(x[1])}</strong></div>`).join('');
+ const extraRows=c.extras.map(x=>`<div class="moneyline"><span>${x[0]}</span><strong>${fmt(x[1])}</strong></div>`).join('');
+ const negotiatedLabel=`<div class="moneyline"><span><strong><em>Negotiated rent amount</em></strong></span><strong><em>${fmt(c.negotiatedAmount)}</em></strong></div>`;
+ $('liveSummary').innerHTML=areaRows
+  +`<div class="moneyline"><span><strong>Estimated rent amount</strong></span><strong>${fmt(c.baseRent)}</strong></div>`
+  +negotiatedLabel
+  +extraRows
+  +`<div class="moneyline total"><span>Total booking amount</span><span>${fmt(c.total)}</span></div>
+    <div class="moneyline"><span>Advance Paid</span><strong>${fmt(c.advance)}</strong></div>
+    <div class="moneyline"><span>Balance to be paid</span><strong>${fmt(c.balance)}</strong></div>
+    <div class="moneyline"><span>Total received (${$('finalPaid').checked?'final paid':'advance paid'})</span><strong>${fmt(c.received)}</strong></div>
+    <div class="moneyline"><span>Expenses Incurred</span><strong>${fmt(c.expenses)}</strong></div>
+    <div class="moneyline total"><span>Net amount after expenses</span><span>${fmt(c.net)}</span></div>`;
+}
+let expensesManuallyEdited=false;
+function calculatedHallExpenses(){
+ return val('cleaning')+val('water')+(val('units')*val('unitRate'))+(val('generator')*val('generatorRate'));
+}
+function refreshAutoExpenses(){
+ if(!expensesManuallyEdited)$('expenses').value=calculatedHallExpenses();
+}
+document.querySelectorAll('#bookingForm input[type="number"]:not([readonly])').forEach(el=>{
+ el.addEventListener('focus',()=>{if(el.value==='0')el.value='';});
+ el.addEventListener('blur',()=>{if(el.value.trim()==='')el.value='0';renderSummary();});
+ el.addEventListener('input',()=>{
+   
+   if(['cleaning','water','units','unitRate','generator','generatorRate'].includes(el.id))refreshAutoExpenses();
+   if(el.id==='expenses')expensesManuallyEdited=true;
+   renderSummary();
+ });
+});
+document.querySelectorAll('#bookingForm input:not([type="number"])').forEach(el=>el.addEventListener('input',renderSummary));
+$('finalPaid').addEventListener('change',()=>{if($('finalPaid').checked){$('finalReceivedAmount').value=String(calculate().total)}renderSummary()});
+document.querySelectorAll('#bookingForm select').forEach(el=>el.addEventListener('change',()=>{
+ if(el.id==='eventTiming')syncSuggestedRent();
+ renderSummary();
+}));
+document.querySelectorAll('input[name="area"]').forEach(el=>el.addEventListener('change',()=>{syncSuggestedRent();renderSummary()}));
+function setTab(id){document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));document.querySelectorAll('.tab-panel').forEach(p=>p.classList.toggle('hidden',p.id!==id));if(id==='search')searchBookings();if(id==='report')$('reportDate').value=$('searchDate').value||$('eventDate').value}
+document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>setTab(b.dataset.tab)));
+function formData(){
+ const c=calculate();return {id:$('bookingId').value||String(Date.now()),eventDate:$('eventDate').value,eventTiming:$('eventTiming').value,eventType:$('eventType').value,guests:val('guests'),areas:c.areas,rentAmount:val('rentAmount'),negotiatedAmount:val('negotiatedAmount'),cleaning:val('cleaning'),water:val('water'),units:val('units'),unitRate:val('unitRate'),generator:val('generator'),generatorRate:val('generatorRate'),sofa:val('sofa'),sofaRate:val('sofaRate'),mic:val('mic'),micRate:val('micRate'),rooms:c.rooms,advance:val('advance'),expenses:val('expenses'),finalPaid:$('finalPaid').checked,finalReceivedAmount:c.finalReceivedAmount,notes:$('notes').value,createdAt:new Date().toISOString(),calc:c};
+}
+function overlaps(a,b){return bookingDate(a)===bookingDate(b)}
+function validateBooking(d,existing){
+ if(!d.eventTiming)return 'Select Event Timing.';
+ if(!d.eventDate)return 'Select the Event Date.';
+ if(!d.areas.length)return 'Select at least one rent area.';
+ if(d.negotiatedAmount>0){
+   const base=d.rentAmount||0;
+   if(base<=0)return 'Select an area and Event Timing to calculate rent before entering a negotiated amount.';
+   if(d.negotiatedAmount<base*0.5||d.negotiatedAmount>base*1.5)return 'Negotiated amount must be between 50% and 150% of the calculated rent ('+fmt(base*0.5)+' – '+fmt(base*1.5)+').';
+ }
+ if(d.advance>d.calc.total)return 'Advance payment cannot exceed the total booking amount.';
+ for(const old of existing){if(old.id===d.id)continue;if(overlaps(d,old)){let sharedArea=d.areas.some(x=>old.areas.includes(x));let sharedRoom=d.rooms.some(x=>old.rooms.includes(x));if(sharedArea||sharedRoom)return 'This time overlaps another booking with the same hall area or room. Check existing bookings first.'}}
+ return '';
+}
+$('bookingForm').addEventListener('submit',e=>{
+ e.preventDefault();const d=formData(),list=allBookings(),err=validateBooking(d,list);if(err){$('formMessage').innerHTML='<div class="notice">'+err+'</div>';return}
+ const idx=list.findIndex(x=>x.id===d.id);if(idx>=0)list[idx]=d;else list.push(d);saveAll(list);$('bookingId').value=d.id;
+ $('formMessage').innerHTML='<div class="notice" style="background:#e8f5ec;color:#205b36">Booking saved successfully on this device.</div>';
+ if(d.finalPaid){setTab('report');$('reportDate').value=d.eventDate;generateReport()}
+ searchBookings();renderSummary();
+});
+function resetForm(){ $('bookingForm').reset();$('bookingId').value='';$('eventDate').value='';$('eventTiming').value='';$('cleaning').value=0;$('water').value=0;$('units').value=0;$('unitRate').value=25;$('generator').value=0;$('generatorRate').value=4000;$('sofa').value=0;$('sofaRate').value=2500;$('mic').value=0;$('micRate').value=2500;$('advance').value=0;$('rentAmount').value=0;$('negotiatedAmount').value=0;expensesManuallyEdited=false;$('expenses').value=calculatedHallExpenses();$('formMessage').innerHTML='';renderSummary()}
+$('newBtn').addEventListener('click',resetForm);
+function deleteBooking(id){
+ const booking=allBookings().find(x=>x.id===id);
+ if(!booking)return;
+ const label=(booking.eventType||'Booking')+' on '+(booking.from||'').replace('T',' ');
+ if(!confirm('Delete '+label+'? This action cannot be undone.'))return;
+ saveAll(allBookings().filter(x=>x.id!==id));
+ if($('bookingId').value===id)resetForm();
+ searchBookings();
+ if(!$('report').classList.contains('hidden'))generateReport();
+ $('formMessage').innerHTML='<div class="notice">Booking deleted successfully.</div>';
+}
+function loadBooking(id){let d=allBookings().find(x=>x.id===id);if(!d)return;resetForm();$('bookingId').value=d.id;$('eventDate').value=bookingDate(d);$('eventTiming').value=d.eventTiming||'';$('eventType').value=d.eventType;$('guests').value=d.guests;
+ ['main','mini','garden'].forEach(x=>document.querySelector(`input[name="area"][value="${x}"]`).checked=d.areas.includes(x));
+ ['bhk','r1','r2','r3','r4'].forEach(x=>document.querySelector(`input[name="room"][value="${x}"]`).checked=d.rooms.includes(x));
+ ['cleaning','water','units','generator','sofa','mic','advance'].forEach(x=>$(x).value=d[x]??0);$('unitRate').value=d.unitRate??25;$('generatorRate').value=d.generatorRate??4000;$('sofaRate').value=d.sofaRate??2500;$('micRate').value=d.micRate??2500;$('rentAmount').value=d.rentAmount??d.calc?.baseRent??d.calc?.rent??0;$('negotiatedAmount').value=d.negotiatedAmount??0;
+ $('expenses').value=d.expenses??0;expensesManuallyEdited=true;
+ $('finalPaid').checked=d.finalPaid;$('finalReceivedAmount').value=d.finalReceivedAmount??d.calc?.total??0;$('notes').value=d.notes||'';setTab('booking');renderSummary();$('formMessage').innerHTML='<div class="notice">Existing booking loaded. Save Booking to update it.</div>'}
+function searchBookings(){
+ const date=$('searchDate').value;const results=allBookings().filter(b=>!date||bookingDate(b)===date).sort((a,b)=>bookingDate(a).localeCompare(bookingDate(b)));
+ $('searchResults').innerHTML=results.length?results.map(b=>`<div class="booking-item"><div><strong>${b.eventType}</strong><br><small>${bookingDate(b)} · ${b.guests} guests · ${fmt(b.calc?.total||0)}</small><br><span class="status ${b.finalPaid?'paid':''}">${b.finalPaid?'Final payment received':'Advance received / balance pending'}</span></div><div class="actions no-print" style="margin:0"><button class="secondary" onclick="loadBooking('${b.id}')">Open booking</button><button class="danger" onclick="deleteBooking('${b.id}')">Delete</button></div></div>`).join(''):'<p class="hint">No bookings found for this date.</p>';
+}
+$('searchDate').addEventListener('change',searchBookings);
+function generateReport(){
+ const date=$('reportDate').value;if(!date){$('reportContent').innerHTML='<p class="hint">Select a date first.</p>';return}
+ const records=allBookings().filter(b=>bookingDate(b)===date);
+ if(!records.length){$('reportContent').innerHTML='<p>No bookings found for '+date+'.</p>';return}
+ const sum=(fn)=>records.reduce((s,b)=>s+fn(b),0);
+ const total=sum(b=>b.calc?.total||0),received=sum(b=>b.finalPaid?Number(b.finalReceivedAmount??b.calc?.total??0):Number(b.advance||0)),expenses=sum(b=>Number(b.expenses||0));
+ $('reportContent').innerHTML=`<div class="report-head"><h2>Function Hall – Daily Financial Report</h2><div><strong>Event date:</strong> ${date}</div><div><strong>Bookings:</strong> ${records.length}</div></div>
+ ${records.map((b,i)=>`<h3>Booking ${i+1}: ${b.eventType}</h3><div><strong>Event date:</strong> ${bookingDate(b)}</div><div><strong>Event timing:</strong> ${{day:'Day Event',night:'Night Event',full:'Full Day Event'}[b.eventTiming]||'—'}</div><div><strong>Guests:</strong> ${b.guests}</div><div><strong>Areas:</strong> ${b.areas.map(x=>areaNames[x]).join(', ')}</div><div><strong>Rooms:</strong> ${b.rooms.map(x=>roomNames[x]).join(', ')||'None'}</div><div><strong>Total booking amount:</strong> ${fmt(b.calc?.total||0)}</div><div><strong>Advance:</strong> ${fmt(b.advance)}</div><div><strong>Final payment:</strong> ${b.finalPaid?'Received':'Pending'}</div><div><strong>Amount received:</strong> ${fmt(b.finalPaid?Number(b.finalReceivedAmount??b.calc?.total??0):b.advance)}</div><div><strong>Balance due:</strong> ${fmt(b.finalPaid?0:Math.max(0,(b.calc?.total||0)-b.advance))}</div><div><strong>Expenses:</strong> ${fmt(b.expenses)}</div><div><strong>Net after expenses (cash received basis):</strong> ${fmt((b.finalPaid?Number(b.finalReceivedAmount??b.calc?.total??0):b.advance)-b.expenses)}</div><div><strong>Notes:</strong> ${escapeHtml(b.notes||'—')}</div><hr>`).join('')}
+ <h3>Daily totals</h3><div class="moneyline"><span>Total booking value</span><strong>${fmt(total)}</strong></div><div class="moneyline"><span>Total amount received</span><strong>${fmt(received)}</strong></div><div class="moneyline"><span>Total outstanding balance</span><strong>${fmt(total-received)}</strong></div><div class="moneyline"><span>Total expenses entered</span><strong>${fmt(expenses)}</strong></div><div class="moneyline total"><span>Net amount received after expenses</span><span>${fmt(received-expenses)}</span></div>
+ <p class="hint">Net amount is calculated as payments received minus expenses entered. Outstanding booking balances are not counted as received.</p>`;
+}
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+$('makeReport').addEventListener('click',generateReport);$('printReport').addEventListener('click',()=>window.print());
+$('printBtn').addEventListener('click',()=>window.print());
+$('exportBtn').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(allBookings(),null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='function-hall-bookings-backup.json';a.click();URL.revokeObjectURL(url)});
+$('importFile').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;try{const data=JSON.parse(await f.text());if(!Array.isArray(data))throw Error('Invalid backup');if(!confirm('Restore backup? This will replace bookings currently saved in this browser.'))return;saveAll(data);searchBookings();alert('Backup restored.')}catch(err){alert('Could not restore: '+err.message)}e.target.value=''});
+$('expenses').value=calculatedHallExpenses();syncSuggestedRent();renderSummary();searchBookings();
+</script>
+</body></html>
