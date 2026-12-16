@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Detailed Canadian Express Entry comparison for unmarried, married non-accompanying spouse, and married accompanying spouse scenarios.">
+<title>Canadian Express Entry PR – Three-Scenario Analysis</title>
+<style>
+:root{--navy:#14243a;--blue:#245b91;--teal:#16877b;--ink:#243247;--muted:#627187;--line:#dce4ed;--bg:#f3f6fa;--white:#fff;--pale:#eaf2fa;--warn:#fff4dc;--warnline:#e7bd61;--green:#eaf6f1;--shadow:0 8px 28px rgba(20,36,58,.08)}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 "Segoe UI",Arial,sans-serif}
+.sidebar{position:fixed;inset:0 auto 0 0;width:285px;background:var(--navy);color:#fff;padding:26px 18px 24px;overflow-y:auto;z-index:10}
+.brand{font-size:17px;font-weight:750;line-height:1.3;margin:0 8px 5px}.brand-sub{font-size:11px;color:#b8c8dc;margin:0 8px 22px}
+.nav-label{font-size:10px;letter-spacing:1.4px;text-transform:uppercase;color:#8fa6c0;margin:20px 9px 7px}
+.sidebar a{display:block;text-decoration:none;color:#dce7f4;padding:8px 10px;border-radius:7px;font-size:13px;margin:2px 0}
+.sidebar a:hover,.sidebar a.active{background:#294563;color:#fff}.sidebar .smallnote{font-size:11px;color:#aabbd0;margin:22px 8px 0}
+main{margin-left:285px;max-width:1240px;padding:34px 42px 70px}
+.hero{background:linear-gradient(125deg,#14243a,#285d8b);color:#fff;border-radius:18px;padding:34px 36px;box-shadow:var(--shadow);margin-bottom:26px}
+.eyebrow{font-size:11px;letter-spacing:1.5px;text-transform:uppercase;color:#b9d7ef;font-weight:700}
+h1{font-size:30px;line-height:1.2;margin:10px 0 12px;color:#fff}.hero p{max-width:850px;color:#e2edf7;margin:0}
+.meta{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.pill{font-size:11px;border:1px solid #6d8eae;border-radius:20px;padding:5px 10px;color:#eff7ff}
+section{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px 28px;margin:20px 0;box-shadow:0 3px 15px rgba(20,36,58,.035)}
+h2{font-size:23px;line-height:1.3;color:var(--navy);margin:0 0 14px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+h3{font-size:17px;color:#1e4c78;margin:24px 0 9px}h4{font-size:14px;color:var(--navy);margin:16px 0 6px}
+p{margin:8px 0 12px}ul,ol{padding-left:22px;margin:8px 0 14px}li{margin:5px 0}
+.lead{font-size:16px;color:#40536b}.muted{color:var(--muted)}.small{font-size:12px;color:var(--muted)}
+.callout{border-left:4px solid var(--blue);background:var(--pale);padding:13px 16px;border-radius:7px;margin:14px 0}
+.warning{border-left-color:#d59b27;background:var(--warn)}.success{border-left-color:var(--teal);background:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:14px 0}
+.tile{border:1px solid var(--line);border-radius:11px;padding:16px;background:#fbfcfe}.tile strong{display:block;color:var(--navy);font-size:13px;margin-bottom:5px}.tile .big{font-size:27px;font-weight:800;color:var(--blue);line-height:1.2}
+table{width:100%;border-collapse:collapse;margin:13px 0 17px;font-size:13px}
+th,td{border:1px solid var(--line);padding:10px 11px;text-align:left;vertical-align:top}
+th{background:#edf3f9;color:#173a5d;font-weight:700}tr:nth-child(even) td{background:#fbfcfe}
+.table-wrap{overflow-x:auto}
+.tag{display:inline-block;border-radius:5px;padding:2px 7px;background:#eaf2fa;color:#245b91;font-size:11px;font-weight:700}
+.score{font-size:22px;font-weight:800;color:var(--blue)}
+a{color:#1d5c97}a:hover{color:#123d67}
+.source-list li{font-size:12px;overflow-wrap:anywhere;margin:8px 0}
+.checklist li{list-style:"□  ";padding-left:4px}
+footer{font-size:12px;color:var(--muted);text-align:center;padding:20px}
+.toplink{font-size:12px;float:right;font-weight:500}
+@media(max-width:900px){.sidebar{position:relative;width:100%;height:auto;max-height:310px}.sidebar nav{columns:2}.sidebar .smallnote{display:none}main{margin:0;padding:18px 14px 40px}.hero{padding:25px 22px}h1{font-size:25px}.grid{grid-template-columns:1fr}}
+@media print{.sidebar{display:none}main{margin:0;max-width:none;padding:0}.hero{print-color-adjust:exact}.hero,section{box-shadow:none;break-inside:avoid}a{color:#123d67}}
+</style>
+</head>
+<body>
+<aside class="sidebar">
+  <div class="brand">CANADIAN EXPRESS ENTRY</div>
+  <div class="brand-sub">Personal PR planning report · Updated 16 December 2026</div>
+  <nav>
+    <div class="nav-label">Overview</div>
+    <a href="#summary">Executive summary</a>
+    <a href="#profile">Your profile & assumptions</a>
+    <a href="#framework">How Express Entry works</a>
+    <div class="nav-label">Three scenarios</div>
+    <a href="#scenario1">1. Not married</a>
+    <a href="#scenario2">2. Married · wife non-accompanying</a>
+    <a href="#scenario3">3. Married · wife accompanying</a>
+    <a href="#comparison">Side-by-side comparison</a>
+    <div class="nav-label">Eligibility & evidence</div>
+    <a href="#fsw">FSW 67-point eligibility</a>
+    <a href="#education">Education & ECA</a>
+    <a href="#language">IELTS / CLB targets</a>
+    <a href="#work">Work experience & NOC</a>
+    <a href="#funds">Settlement funds</a>
+    <a href="#spouse">Spouse disclosure & medicals</a>
+    <div class="nav-label">Planning</div>
+    <a href="#marriage">Charlotte marriage process</a>
+    <a href="#h1b">US H-1B & working during PR</a>
+    <a href="#residency">PR residency obligation</a>
+    <a href="#timeline">Recommended action plan</a>
+    <a href="#documents">Document checklist</a>
+    <a href="#risks">Risks & unresolved items</a>
+    <a href="#sources">Official sources</a>
+    <a href="#end-to-end">End-to-end sequence</a>
+  </nav>
+  <div class="smallnote">For planning and education only. Immigration rules and program settings can change. Confirm the live IRCC profile calculator and instructions before filing.</div>
+</aside>
+
+<main id="top">
+<header class="hero">
+  <div class="eyebrow">Personalized immigration planning report</div>
+  <h1>Canadian Permanent Residence<br>Three-Scenario Express Entry Analysis</h1>
+  <p>A structured comparison of applying while unmarried, applying after marriage with a non-accompanying wife, and applying after marriage with an accompanying wife — including CRS estimates, Federal Skilled Worker eligibility, documents, funds, US H-1B considerations and a practical timeline.</p>
+  <div class="meta"><span class="pill">Prepared: 16 Dec 2026</span><span class="pill">Applicant age: 29</span><span class="pill">Current base: Charlotte, North Carolina</span><span class="pill">Target: relocate to Canada in 2–3 years</span></div>
+</header>
+
+<section id="summary">
+<h2>1. Executive summary</h2>
+<p class="lead">Based on the facts currently available, all three scenarios appear capable of meeting the Federal Skilled Worker (FSW) selection threshold, provided the Master's credentials receive the expected ECA equivalency, the work experience meets the NOC and continuity rules, and the IELTS results reach the assumed levels.</p>
+<div class="grid">
+  <div class="tile"><strong>Scenario 1 · Not married</strong><div class="big">469</div><span class="small">Illustrative CRS at CLB 9</span></div>
+  <div class="tile"><strong>Scenario 2 · Married, wife not accompanying</strong><div class="big">469</div><span class="small">Illustrative CRS at CLB 9</span></div>
+  <div class="tile"><strong>Scenario 3 · Married, wife accompanying</strong><div class="big">472</div><span class="small">Illustrative CRS at CLB 9</span></div>
+</div>
+<div class="callout warning"><strong>Important 2026 rule update:</strong> IRCC's CRS page now reflects changes effective 3 November 2026, including a new Labour Market Integration factor for Canadian work experience or qualifying high-wage Canadian job offers. The estimates above assume no Canadian work experience and no qualifying Canadian job offer, so this factor contributes zero. The prior estimates remain arithmetically consistent with the current published grid under those assumptions; do not reuse them if your Canadian work/job-offer facts change. <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html" target="_blank" rel="noopener">IRCC CRS criteria</a>.</div>
+<p><strong>Practical conclusion:</strong> If you are genuinely planning to marry in January or February 2027 and want your wife to obtain PR with you, Scenario 3 is the most aligned with that goal. If you are not yet legally married when you submit a profile, you must truthfully declare your then-current status and update IRCC immediately after marriage. Do not select a marital status based on a planned future wedding.</p>
+<p>Scenario 2 does not create an immigration shortcut for the spouse: she must still be declared, examined as required, and included in the family-size calculation for settlement funds even though she is not immigrating with you in that application. Not declaring or not completing required examination can create serious future sponsorship problems.</p>
+</section>
+
+<section id="profile">
+<h2>2. Your profile and planning assumptions</h2>
+<h3>Facts supplied so far</h3>
+<div class="table-wrap"><table>
+<tr><th>Item</th><th>Current information</th><th>How it is used in this report</th></tr>
+<tr><td>Principal applicant age</td><td>29</td><td>CRS age points assume you remain in the 20–29 band when assessed.</td></tr>
+<tr><td>Current immigration status</td><td>Approved H-1B; working in the United States</td><td>US status is separate from Canadian PR. Earlier information indicated H-1B validity to March 2027; verify the I-797 and I-94.</td></tr>
+<tr><td>Occupation</td><td>Senior Software Engineer</td><td>Possible NOC families include software engineers/designers (21231) or software developers/programmers (21232); duties determine the code.</td></tr>
+<tr><td>Education</td><td>US Master's degree</td><td>Assumed Canadian Master's equivalency only after a positive immigration ECA.</td></tr>
+<tr><td>Work experience</td><td>About 5 years of US skilled experience after Master's, across 2 employers</td><td>Assumed qualifying foreign skilled experience; exact dates, hours, paid status and duties must be verified.</td></tr>
+<tr><td>Language</td><td>IELTS not yet taken; target CLB 9</td><td>Scores assume CLB 9 in all four abilities.</td></tr>
+<tr><td>Settlement funds</td><td>More than CAD $35,000</td><td>Assumed accessible, unborrowed funds with acceptable bank evidence.</td></tr>
+<tr><td>Wife / intended wife</td><td>Age 25–29; US Master's; about 5 years of US skilled work; targeting CLB 9; ECA not yet obtained</td><td>Her education and language add spouse-factor CRS points only if she accompanies you; US work experience does not add the spouse Canadian-work-experience factor.</td></tr>
+<tr><td>Marriage plan</td><td>Both live in Charlotte, North Carolina; marriage planned around Jan/Feb 2027</td><td>Marriage is not legally effective for immigration until the ceremony/marriage is legally completed.</td></tr>
+<tr><td>Relocation objective</td><td>Move to Canada in approximately 2–3 years</td><td>Must be reconciled with PR residency obligation; simply obtaining PR and remaining in the US for 2–3 years can be risky.</td></tr>
+</table></div>
+<div class="callout"><strong>Assumptions behind all score illustrations:</strong> one qualifying Master's ECA for each person whose education is counted; IELTS General Training CLB 9 in each ability; 3+ years of eligible foreign skilled work for CRS transferability; no Canadian work experience; no qualifying Canadian job offer; no provincial nomination; no French points; no Canadian sibling points; no Canadian education points; no dependent children. If any assumption differs, the score changes.</div>
+</section>
+
+<section id="framework">
+<h2>3. How Express Entry works</h2>
+<p>Express Entry is the online system that manages applications for certain economic immigration programs. For your current fact pattern, the likely program to assess first is the <strong>Federal Skilled Worker Program (FSW)</strong>, because your skilled work experience is in the United States and you have not described qualifying Canadian work experience.</p>
+<ol>
+<li><strong>Program eligibility:</strong> First determine whether you meet FSW minimum requirements, including skilled work, language, education/ECA and settlement funds.</li>
+<li><strong>FSW selection grid:</strong> Score at least 67 out of 100 on the separate FSW selection factors. This is an eligibility threshold, not your pool ranking.</li>
+<li><strong>Express Entry profile:</strong> Enter your details and receive a CRS score. The CRS ranks candidates in the pool.</li>
+<li><strong>Invitation to Apply (ITA):</strong> You need to receive an invitation in a draw for which you qualify. A high-enough CRS is not a guarantee of an ITA.</li>
+<li><strong>Permanent residence application:</strong> After an ITA, submit a complete application within the deadline shown by IRCC (currently 60 days), with supporting documents and fees.</li>
+<li><strong>Decision and landing:</strong> If approved, follow the Confirmation of Permanent Residence (COPR) instructions and become a permanent resident by completing the required landing/confirmation process before document expiry.</li>
+</ol>
+<p class="small">The FSW selection score and CRS are two different scoring systems. The official FSW page confirms the 67/100 threshold and the official CRS page explains the pool-ranking factors.</p>
+</section>
+
+<section id="scenario1">
+<h2>4. Scenario 1 — Not married when applying</h2>
+<p class="lead">You submit your Express Entry profile and PR application as a single applicant because you are not legally married and are not in a common-law partnership at the relevant time.</p>
+<h3>Illustrative CRS calculation at CLB 9</h3>
+<div class="table-wrap"><table>
+<tr><th>Factor</th><th>Assumed points</th><th>Reason</th></tr>
+<tr><td>Age (29)</td><td>110</td><td>Maximum age points in the no-accompanying-spouse grid for age 20–29.</td></tr>
+<tr><td>Education (Master's ECA)</td><td>135</td><td>Assumes ECA confirms Canadian Master's equivalency.</td></tr>
+<tr><td>First official language (CLB 9 all four)</td><td>124</td><td>31 points per ability × 4 under the no-spouse grid.</td></tr>
+<tr><td>Education + language transferability</td><td>50</td><td>Master's plus CLB 9 in all four abilities.</td></tr>
+<tr><td>Foreign work + language transferability</td><td>50</td><td>Assumes 3+ years of qualifying foreign skilled work and CLB 9 all four.</td></tr>
+<tr><td>Labour Market Integration factor</td><td>0</td><td>No Canadian work experience or qualifying Canadian high-wage job offer assumed.</td></tr>
+<tr><td>Additional points</td><td>0</td><td>No nomination, French, Canadian education or qualifying Canadian sibling assumed.</td></tr>
+<tr><td><strong>Illustrative total</strong></td><td><strong class="score">469</strong></td><td>Subject to official profile calculation and evidence.</td></tr>
+</table></div>
+<h3>FSW selection-factor estimate</h3>
+<table><tr><th>Factor</th><th>Illustrative points</th></tr>
+<tr><td>Age 18–35</td><td>12</td></tr><tr><td>Master's degree (ECA equivalency)</td><td>23</td></tr><tr><td>First language CLB 9+ in all four abilities</td><td>24</td></tr><tr><td>4–5 years skilled work experience</td><td>13</td></tr><tr><td>Arranged employment / adaptability assumed</td><td>0</td></tr><tr><td><strong>Total</strong></td><td><strong>72 / 100</strong></td></tr></table>
+<p><span class="tag">Above threshold</span> The estimate is 5 points above the 67-point FSW threshold. The result depends on the Master's ECA, the language scores and the qualifying work-experience period.</p>
+<h3>Advantages</h3>
+<ul><li>CRS uses the no-accompanying-spouse scoring grid, which gives slightly higher principal-applicant core points than the accompanying-spouse grid.</li><li>No spouse ECA or spouse IELTS is needed to calculate your score while you are genuinely single.</li><li>Less documentation and lower application complexity than a joint application.</li></ul>
+<h3>Disadvantages and major caution</h3>
+<ul><li>Your future wife is not included as a PR applicant in this scenario.</li><li>If you marry after creating a profile or after receiving an ITA but before submitting the PR application, you must update your marital status and provide spouse details. Your CRS and eligibility must be recalculated under the actual facts.</li><li>If you marry after submitting the PR application but before finalization/landing, you must notify IRCC and follow its instructions. Do not assume the original single-applicant application can simply continue unchanged.</li></ul>
+<div class="callout warning"><strong>Timing caution:</strong> Since your marriage is planned soon, do not choose the single-applicant route merely to preserve the higher-looking score. The correct marital status is based on your legal status at each relevant stage. A profile must always be truthful and updated when circumstances change.</div>
+</section>
+
+<section id="scenario2">
+<h2>5. Scenario 2 — Married, wife is non-accompanying</h2>
+<p class="lead">You are legally married when you apply, but you declare your wife as a non-accompanying family member. You seek PR for yourself now and do not include her as a person immigrating with you in this application.</p>
+<h3>Illustrative CRS calculation at CLB 9</h3>
+<div class="callout success"><strong>Key CRS rule:</strong> IRCC says you are scored as if you do not have a spouse for core/human-capital points when your spouse is not coming with you to Canada. Therefore, under the stated assumptions, the principal-applicant CRS estimate is the same as Scenario 1.</div>
+<table>
+<tr><th>Factor</th><th>Assumed points</th></tr>
+<tr><td>Age 29</td><td>110</td></tr><tr><td>Master's ECA</td><td>135</td></tr><tr><td>CLB 9 all four abilities</td><td>124</td></tr><tr><td>Education + language transferability</td><td>50</td></tr><tr><td>Foreign work + language transferability</td><td>50</td></tr><tr><td>Labour Market Integration factor</td><td>0</td></tr><tr><td>Spouse factors</td><td>Not added because spouse is non-accompanying</td></tr><tr><td><strong>Illustrative total</strong></td><td><strong class="score">469</strong></td></tr>
+</table>
+<h3>FSW selection-factor estimate</h3>
+<table><tr><th>Factor</th><th>Illustrative points</th></tr>
+<tr><td>Age</td><td>12</td></tr><tr><td>Master's</td><td>23</td></tr><tr><td>CLB 9</td><td>24</td></tr><tr><td>4–5 years skilled work</td><td>13</td></tr><tr><td>Spouse adaptability points</td><td>0 assumed — spouse is not accompanying</td></tr><tr><td><strong>Total</strong></td><td><strong>72 / 100</strong></td></tr></table>
+<h3>Important obligations even when wife is not accompanying</h3>
+<ul>
+<li><strong>Declare your wife.</strong> She is a family member and must be disclosed accurately in your Express Entry profile and PR application.</li>
+<li><strong>Medical examination:</strong> IRCC states family members must undergo the required immigration medical examination even if they are not accompanying. If a family member cannot complete it, IRCC requires disclosure and a written explanation with evidence.</li>
+<li><strong>Police certificates and other checks:</strong> Follow the personalized IRCC checklist and instructions for your wife and every family member. Do not assume non-accompanying means no background or medical process.</li>
+<li><strong>Proof of funds:</strong> Your family size includes your spouse even if she is not coming to Canada. The current published two-person minimum is CAD $19,001.</li>
+<li><strong>Future sponsorship risk:</strong> IRCC warns that you generally cannot sponsor a family member later if you failed to declare them and they were not examined as required in your PR application. This is a serious reason not to omit or misclassify your wife.</li>
+</ul>
+<h3>Advantages</h3>
+<ul><li>You may immigrate first and potentially arrange your wife's move later, subject to the exact family-member examination and sponsorship rules.</li><li>Your CRS estimate remains at the no-accompanying-spouse level under the assumptions used here.</li></ul>
+<h3>Disadvantages</h3>
+<ul><li>Your wife does not obtain PR through your application as an accompanying applicant.</li><li>You still have to disclose her, account for her in family size and meet applicable examination requirements.</li><li>If you both intend to relocate together, this structure may add a later immigration process and uncertainty rather than simplify matters.</li></ul>
+<div class="callout warning"><strong>Not a way to keep spouse details out of the file:</strong> “Non-accompanying” does not mean “undeclared.” Do not choose this option unless it reflects a genuine plan and you understand the consequences with a Canadian immigration professional.</div>
+</section>
+
+<section id="scenario3">
+<h2>6. Scenario 3 — Married, wife is accompanying</h2>
+<p class="lead">You are legally married and both of you are included in the PR application, with your wife declared as accompanying. This best matches the stated intention that both of you eventually relocate to Canada together.</p>
+<h3>Illustrative CRS calculation at CLB 9</h3>
+<table>
+<tr><th>Factor</th><th>Assumed points</th><th>Reason</th></tr>
+<tr><td>Age (29)</td><td>100</td><td>Accompanying-spouse grid, age 20–29.</td></tr>
+<tr><td>Principal applicant Master's ECA</td><td>126</td><td>Canadian Master's equivalency assumed.</td></tr>
+<tr><td>Principal applicant first language CLB 9</td><td>116</td><td>29 points per ability × 4.</td></tr>
+<tr><td>Education + language transferability</td><td>50</td><td>Master's plus CLB 9 all four abilities.</td></tr>
+<tr><td>Foreign work + language transferability</td><td>50</td><td>Assumes 3+ years qualifying foreign skilled work and CLB 9 all four.</td></tr>
+<tr><td>Wife's Master's ECA</td><td>10</td><td>Spouse education points, assuming her ECA confirms Master's equivalency.</td></tr>
+<tr><td>Wife's language CLB 9</td><td>20</td><td>5 points per ability × 4, assuming her approved test results are CLB 9 or higher in each.</td></tr>
+<tr><td>Wife's US work experience</td><td>0</td><td>Foreign work experience does not earn the spouse Canadian-work-experience CRS factor.</td></tr>
+<tr><td>Labour Market Integration factor</td><td>0</td><td>No Canadian work experience / qualifying Canadian high-wage job offer assumed.</td></tr>
+<tr><td><strong>Illustrative total</strong></td><td><strong class="score">472</strong></td><td>Subject to official profile calculation and supporting evidence.</td></tr>
+</table>
+<h3>FSW selection-factor estimate</h3>
+<table><tr><th>Factor</th><th>Illustrative points</th></tr>
+<tr><td>Age</td><td>12</td></tr><tr><td>Master's</td><td>23</td></tr><tr><td>CLB 9 all four abilities</td><td>24</td></tr><tr><td>4–5 years skilled work</td><td>13</td></tr><tr><td>Accompanying spouse language adaptability (at least CLB 4 in all four)</td><td>5</td></tr><tr><td><strong>Total</strong></td><td><strong>77 / 100</strong></td></tr></table>
+<p>The spouse-language adaptability points in the FSW grid are separate from CRS spouse-language points. For FSW, your wife only needs at least CLB 4 in all four abilities to qualify for the 5 adaptability points, with valid test results. The estimate assumes she will provide an approved test.</p>
+<h3>How your wife's profile helps</h3>
+<ul>
+<li>Her US Master's can contribute up to 10 CRS spouse-education points after an acceptable ECA.</li>
+<li>Her IELTS General Training result can contribute up to 20 CRS spouse-language points if she reaches CLB 9 or higher in all four abilities.</li>
+<li>Her US skilled work history does not directly add CRS spouse-factor points. The spouse work factor is for Canadian work experience.</li>
+<li>Her own age and work history do not get added to your core CRS score as though she were a second principal applicant. You can, however, compare both of you as separate potential principal applicants and choose the stronger profile.</li>
+<li>She must also be declared, examined and provide the documents requested for an accompanying spouse.</li>
+</ul>
+<h3>Advantages</h3>
+<ul><li>Both of you can obtain PR through the same application if approved.</li><li>Her ECA and language results can add spouse-factor points to your CRS.</li><li>It aligns with your stated plan to move to Canada together.</li><li>You can also calculate a separate profile with your wife as principal applicant. Based on the same age band, education, language and work assumptions, her estimated score could be similar, but her exact age and experience dates should be used.</li></ul>
+<h3>Disadvantages / requirements</h3>
+<ul><li>CRS core points for the principal applicant are lower in the accompanying-spouse grid.</li><li>Her ECA and language test add time and cost; her ECA is not yet complete.</li><li>Both applicants need accurate education, work, identity, medical and police documentation.</li><li>The application and settlement-fund requirement are assessed for a family of two.</li></ul>
+</section>
+
+<section id="comparison">
+<h2>7. Side-by-side comparison</h2>
+<div class="table-wrap"><table>
+<tr><th>Topic</th><th>Scenario 1<br>Not married</th><th>Scenario 2<br>Married, wife non-accompanying</th><th>Scenario 3<br>Married, wife accompanying</th></tr>
+<tr><td>Illustrative CRS</td><td><strong>469</strong></td><td><strong>469</strong></td><td><strong>472</strong></td></tr>
+<tr><td>FSW estimate</td><td>72/100</td><td>72/100</td><td>77/100</td></tr>
+<tr><td>CRS core grid</td><td>No spouse</td><td>No spouse (IRCC rule for non-accompanying spouse)</td><td>With spouse</td></tr>
+<tr><td>Spouse CRS points</td><td>Not applicable</td><td>Not applicable</td><td>Up to 30 in this illustration (10 education + 20 language)</td></tr>
+<tr><td>Spouse ECA</td><td>Not required for single profile</td><td>Not used for spouse CRS points</td><td>Needed to claim spouse education points</td></tr>
+<tr><td>Spouse IELTS</td><td>Not applicable</td><td>Not used for spouse CRS points; may still be relevant if requested for another reason</td><td>Needed to claim spouse language CRS points; CLB 4 all abilities can support FSW adaptability</td></tr>
+<tr><td>Spouse must be declared</td><td>No, if genuinely unmarried/no common-law partner</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Spouse immigration included</td><td>No</td><td>No</td><td>Yes</td></tr>
+<tr><td>Family size for proof of funds</td><td>1</td><td>2</td><td>2</td></tr>
+<tr><td>Current published minimum funds</td><td>CAD $15,263</td><td>CAD $19,001</td><td>CAD $19,001</td></tr>
+<tr><td>Matches goal of moving together</td><td>Only if later status changes handled</td><td>No, not in this application</td><td><strong>Yes</strong></td></tr>
+</table></div>
+<div class="callout"><strong>What the 3-point CRS difference means:</strong> Scenario 3 is not automatically better in every respect, but under the assumptions here your wife's Master's and CLB 9 test add 30 spouse points, while the principal applicant's core points fall by 27 when moving to the accompanying-spouse grid. Your wife's 30 spouse-factor points more than offset that reduction, producing a net increase of 3 points in this illustration. Always verify with the official live CRS calculator because any changed score table or answer can alter the total.</div>
+<p class="small">These are estimates based on the published CRS table, not an official IRCC assessment. They assume no points under the post-November 2026 Labour Market Integration factor. CRS draws and cut-offs vary and are not predicted here.</p>
+</section>
+
+<section id="fsw">
+<h2>8. Federal Skilled Worker — the 67-point test</h2>
+<p>To qualify through FSW, you must meet the program's minimum requirements and score at least 67/100 on its selection factors. The table below is the estimate used in this report.</p>
+<table><tr><th>Selection factor</th><th>Single / non-accompanying spouse</th><th>Accompanying spouse</th><th>Assumption</th></tr>
+<tr><td>Age</td><td>12</td><td>12</td><td>Age 29</td></tr>
+<tr><td>Education</td><td>23</td><td>23</td><td>Master's equivalency confirmed by ECA</td></tr>
+<tr><td>First official language</td><td>24</td><td>24</td><td>CLB 9+ in all four abilities</td></tr>
+<tr><td>Skilled work experience</td><td>13</td><td>13</td><td>4–5 years qualifying experience</td></tr>
+<tr><td>Arranged employment</td><td>0</td><td>0</td><td>No qualifying Canadian arranged employment assumed</td></tr>
+<tr><td>Adaptability</td><td>0</td><td>5</td><td>Accompanying spouse has CLB 4+ in all four abilities</td></tr>
+<tr><td><strong>Total</strong><td><strong>72</strong></td><td><strong>77</strong></td><td>Minimum is 67</td></tr></table>
+<h3>What can change the FSW score?</h3>
+<ul><li>If IELTS is below CLB 9, the language score falls. The minimum FSW language level is CLB 7 in each ability; a score below CLB 7 in any ability can make you ineligible under the first official language requirement.</li><li>If ECA does not confirm a Master's equivalency, education points may be lower.</li><li>If the work history is not at least one year continuous in the selected primary occupation, FSW eligibility may fail even if total years across jobs look sufficient.</li><li>FSW work-experience points are based on total qualifying years (4–5 years = 13 points), but the minimum program requirement has a separate continuity and primary-occupation test.</li><li>Adaptability points are limited and cannot be assumed just because the spouse has a Master's or foreign work experience. In this case the 5 points are based on the accompanying spouse's qualifying language result.</li></ul>
+<p><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html" target="_blank" rel="noopener">Official FSW program and selection-factor grid</a>.</p>
+</section>
+
+<section id="education">
+<h2>9. Education and Educational Credential Assessment (ECA)</h2>
+<h3>Your Master's degree</h3>
+<ul>
+<li>Because the degree was completed in the United States, it is foreign education for Canadian immigration purposes.</li>
+<li>For FSW eligibility and CRS education points, obtain an ECA for immigration purposes from an IRCC-designated organization.</li>
+<li>The score estimates assume the ECA result is equivalent to a Canadian Master's degree. A US Master's does not automatically receive Canadian Master's points without the assessment.</li>
+<li>In most cases, if your highest completed credential is a Master's, assessing that credential may be sufficient. If you want points for two or more credentials, the relevant credentials each need assessment as required by IRCC.</li>
+<li>An ECA is generally valid for five years for Express Entry purposes; it must be valid when you create the profile and when you submit the PR application.</li>
+</ul>
+<h3>Your wife's Master's degree</h3>
+<ul><li>Scenario 1: no spouse ECA needed for the single-applicant CRS calculation.</li><li>Scenario 2: wife is non-accompanying, so her education does not contribute spouse CRS points in your profile. Still declare her and follow the family-member requirements.</li><li>Scenario 3: obtain her own ECA if you want to claim the spouse education points (assumed 10 in the calculation).</li></ul>
+<div class="callout"><strong>Practical recommendation:</strong> Start both ECAs early if Scenario 3 is the intended route or if you want to compare which spouse should be principal applicant. Keep the ECA report and reference number, and verify that the exact result—not just the US degree title—supports the claimed Canadian equivalency.</div>
+<p><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessment.html" target="_blank" rel="noopener">IRCC — Educational Credential Assessment</a>.</p>
+</section>
+
+<section id="language">
+<h2>10. IELTS General Training and CLB targets</h2>
+<p>For economic immigration, use an IRCC-approved language test. IELTS General Training is the test type typically used for immigration; IELTS Academic is not the test to select for this purpose. Each of the four abilities is assessed separately.</p>
+<table><tr><th>CLB level</th><th>Listening</th><th>Reading</th><th>Writing</th><th>Speaking</th></tr>
+<tr><td><strong>CLB 9 target</strong></td><td><strong>8.0</strong></td><td><strong>7.0</strong></td><td><strong>7.0</strong></td><td><strong>7.0</strong></td></tr>
+<tr><td>CLB 10 target</td><td>8.5</td><td>8.0</td><td>7.5</td><td>7.5</td></tr></table>
+<ul>
+<li>Target CLB 9 in all four abilities, not an overall IELTS average of 7.0.</li>
+<li>One ability below CLB 9 reduces language points and can affect skill-transferability points.</li>
+<li>For Scenario 3, your wife should also target CLB 9 in all four abilities to maximize spouse-language CRS points.</li>
+<li>For the FSW adaptability points in Scenario 3, her threshold is lower: CLB 4 or higher in all four abilities, but her result must be from an approved test and valid when required.</li>
+<li>Language test results are valid for two years for Express Entry; plan the test date so the result remains valid at profile and application stages.</li>
+</ul>
+<p><a href="https://www.ielts.org/take-a-test/test-types/ielts-general-training-test" target="_blank" rel="noopener">IELTS General Training format</a> · <a href="https://www.ielts.org/organisations/ielts-for-organisations/compare-ielts" target="_blank" rel="noopener">IELTS-to-CLB comparison</a>.</p>
+</section>
+
+<section id="work">
+<h2>11. Work experience, NOC selection and evidence</h2>
+<h3>Possible NOC options</h3>
+<p>Your stated job title is Senior Software Engineer. Possible NOC options to investigate include:</p>
+<ul><li><strong>NOC 21231 — Software engineers and designers.</strong></li><li><strong>NOC 21232 — Software developers and programmers.</strong></li></ul>
+<p>Do not select a NOC based only on job title. Compare the actual day-to-day responsibilities with the NOC lead statement and main duties. The selected primary occupation should be the one that best reflects the work you actually performed.</p>
+<h3>FSW minimum work requirement</h3>
+<ul>
+<li>At least one year of continuous, paid work experience (or the equivalent in qualifying part-time work) in the primary occupation within the relevant 10-year period.</li>
+<li>The occupation must be in an eligible TEER category (0, 1, 2 or 3).</li>
+<li>The experience must meet the required hours (1,560 hours) and be supported by reliable evidence.</li>
+<li>Additional eligible work with another employer can count toward the total years, provided dates, hours, duties and other requirements are met. Two employers are not a problem by themselves.</li>
+<li>Do not double-count overlapping work periods. Part-time, concurrent or self-employed arrangements require careful review of the rules and evidence.</li>
+</ul>
+<h3>Evidence to collect from both employers</h3>
+<ul class="checklist">
+<li>Detailed employer reference letter on company letterhead.</li><li>Exact start and end dates.</li><li>Job title and employment status.</li><li>Hours per week and whether full-time or part-time.</li><li>Salary and benefits.</li><li>Detailed duties and responsibilities (not just a generic job description).</li><li>Manager/HR name, title, signature, email and phone number.</li><li>Offer letters, promotion letters and employment agreements.</li><li>Pay statements, W-2s, tax transcripts or other payroll/tax evidence.</li><li>Any additional records needed to explain gaps, employer changes or contracting arrangements.</li>
+</ul>
+<p>If any work was performed as an independent contractor or through a 1099 arrangement, it is not automatically excluded, but you should preserve strong evidence of paid work, client/employer relationship, hours, duties, contracts, invoices and tax records. IRCC will assess the actual facts.</p>
+<div class="callout warning"><strong>Critical:</strong> Five years of employment history does not automatically mean five years of qualifying skilled work. The work must fit the selected NOC/TEER and be supported by credible evidence. The one-year continuous primary-occupation requirement is particularly important for FSW.</div>
+</section>
+
+<section id="funds">
+<h2>12. Settlement funds</h2>
+<p>For FSW, you generally need proof of settlement funds unless an applicable exemption applies (for example, qualifying Canadian Experience Class eligibility or authorization to work in Canada with a valid qualifying job offer). A US H-1B job is not, by itself, a Canadian job offer or an exemption.</p>
+<table><tr><th>Family size</th><th>Current IRCC published minimum</th><th>Scenario</th></tr>
+<tr><td>1</td><td><strong>CAD $15,263</strong></td><td>Scenario 1 — genuinely unmarried</td></tr>
+<tr><td>2</td><td><strong>CAD $19,001</strong></td><td>Scenario 2 and Scenario 3 — married, whether wife accompanies or not</td></tr></table>
+<p>IRCC's current proof-of-funds page identifies these amounts as updated 7 July 2025. Recheck the table immediately before filing because IRCC can update the minimums.</p>
+<h3>Your stated funds</h3>
+<p>You indicated that you have more than CAD $35,000. On the amounts currently published, this is above the one-person and two-person minimums. For a married applicant, use the two-person family size even if the wife is non-accompanying.</p>
+<h3>How to document funds</h3>
+<ul><li>Obtain official bank letters on bank letterhead with contact details, account numbers, opening dates, current balances and six-month average balances.</li><li>Disclose outstanding debts as required by the bank-letter instructions.</li><li>Funds must be available, transferable and legally accessible when you apply and when the PR visa is issued.</li><li>Funds cannot be borrowed for the purpose of meeting the requirement; home equity is not acceptable settlement money.</li><li>If relying on a joint account or funds held in your wife's name, show that you have legal access to the funds.</li><li>Maintain the required amount through the relevant application and decision stages.</li></ul>
+<p><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html" target="_blank" rel="noopener">IRCC — Proof of funds</a>.</p>
+</section>
+
+<section id="spouse">
+<h2>13. Spouse disclosure, non-accompanying status and medicals</h2>
+<p>Once legally married, your spouse is part of your family composition for immigration purposes whether or not she accompanies you to Canada.</p>
+<h3>If wife is accompanying</h3>
+<ul><li>Include her as an accompanying spouse in the profile and PR application.</li><li>Provide the marriage certificate and requested identity, civil-status, education, language, police and medical documents.</li><li>Complete her ECA and language test if claiming her spouse-factor CRS points.</li><li>Use family size two for settlement funds.</li></ul>
+<h3>If wife is non-accompanying</h3>
+<ul><li>Declare her as your spouse and mark her non-accompanying accurately.</li><li>IRCC says all family members must be declared and must have the required medical examination, including those who are not applying for PR with you.</li><li>Follow the individualized document checklist for police certificates and any other checks.</li><li>Use family size two for settlement funds.</li><li>Do not assume you can sponsor her later if she is omitted or not examined. IRCC specifically warns that a family member who was not declared and examined may not be sponsorable later.</li></ul>
+<div class="callout warning">Never omit a spouse or dependent child from the application. If you are unsure whether a particular examination or document is required, obtain written guidance from IRCC or a licensed Canadian immigration lawyer/RCIC before submission.</div>
+<p><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/apply-permanent-residence.html" target="_blank" rel="noopener">IRCC — Apply for permanent residence; family-member declaration and examination</a>.</p>
+</section>
+
+<section id="marriage">
+<h2>14. Marriage in Charlotte, North Carolina</h2>
+<p>You and your intended wife both live in Charlotte and have said you plan to marry around January or February 2027. The following is a practical summary of the Mecklenburg County process discussed.</p>
+<h3>Marriage licence</h3>
+<ul>
+<li>Both applicants should attend the Mecklenburg County Register of Deeds in person.</li>
+<li>Bring valid, unexpired government-issued photo ID. A valid passport is accepted.</li>
+<li>Bring proof of a valid Social Security Number, such as the Social Security card, W-2, pay stub or another legal document showing the SSN.</li>
+<li>Both applicants should complete the online application in advance; the county recommends doing so about 30 days before the office visit.</li>
+<li>The licence is valid for 60 days and can be used anywhere in North Carolina, but must be returned to the issuing office.</li>
+<li>The Register of Deeds issues the licence but does not perform the wedding ceremony.</li>
+</ul>
+<h3>Office and indicative fees</h3>
+<table><tr><th>Item</th><th>Details</th></tr>
+<tr><td>Mecklenburg County Register of Deeds</td><td>720 E. 4th Street, Room 105, Charlotte, NC 28202</td></tr>
+<tr><td>Phone</td><td>(704) 336-2443 — confirm current service details before visiting</td></tr>
+<tr><td>Marriage licence fee</td><td>USD $60</td></tr>
+<tr><td>Certified marriage certificate</td><td>USD $10 each; two copies would be USD $20</td></tr>
+<tr><td>Indicative total for licence + two certified copies</td><td>USD $80, excluding any ceremony or other fee</td></tr></table>
+<h3>Civil ceremony</h3>
+<ul><li>Mecklenburg County Courthouse weddings are listed as appointment-only, Monday to Friday, 2:00–4:30 p.m.; appointments are made online through the court's current scheduling process.</li><li>Courthouse address: 832 E. 4th Street, Charlotte, NC 28202.</li><li>Arrange two witnesses and confirm with the court whether you must bring them and whether any ceremony fee applies.</li><li>After the ceremony, obtain certified copies of the recorded marriage certificate and keep secure digital scans.</li></ul>
+<h3>Suggested planning sequence (not confirmed appointments)</h3>
+<table><tr><th>Period</th><th>Action</th></tr>
+<tr><td>Early January 2027</td><td>Complete the online licence application and verify current document/appointment requirements.</td></tr>
+<tr><td>January 2027</td><td>Both attend the Register of Deeds with passport and SSN evidence; obtain licence.</td></tr>
+<tr><td>Within 60 days of licence issue</td><td>Attend the booked civil ceremony with witnesses.</td></tr>
+<tr><td>After recording</td><td>Order at least two certified marriage certificates and retain scans.</td></tr>
+<tr><td>After legal marriage</td><td>Use the actual legal marriage date and update any Express Entry profile or application accurately.</td></tr></table>
+<div class="callout warning"><strong>Do not treat the suggested dates as bookings.</strong> Confirm current availability, fee schedule, witness rules and online booking procedure directly with Mecklenburg County before making travel arrangements.</div>
+<p>Official links: <a href="https://deeds.mecknc.gov/Services/Marriage-Licenses" target="_blank" rel="noopener">Marriage licence instructions</a> · <a href="https://deeds.mecknc.gov/Uniform-Fee-Schedule" target="_blank" rel="noopener">Register of Deeds fee schedule</a> · <a href="https://www.nccourts.gov/locations/mecklenburg-county/mecklenburg-county-courthouse" target="_blank" rel="noopener">Mecklenburg County Courthouse / wedding appointments</a>.</p>
+<h3>Canadian immigration treatment of the marriage</h3>
+<p>For Canadian immigration, use the legal marriage certificate issued by the competent North Carolina authority as evidence of the marriage. Keep the marriage date consistent across the Express Entry profile, forms and supporting documents. If your marital status changes after profile creation, after an ITA or after PR submission, promptly update IRCC and follow the instructions for the stage your application has reached. Do not assume that the score or ITA remains valid after a material change.</p>
+</section>
+
+<section id="h1b">
+<h2>15. Continuing US employment on H-1B while pursuing Canadian PR</h2>
+<p>Canadian PR processing and US H-1B status are separate legal matters. You can generally prepare a Canadian Express Entry profile while residing and working in the United States, but your Canadian PR application does not extend, renew or protect your H-1B status.</p>
+<h3>US H-1B items to manage independently</h3>
+<ul><li>Verify the H-1B approval notice (I-797), petition validity, I-94 admission record and passport/visa stamp status.</li><li>Earlier information indicated H-1B validity to March 2027. Confirm the exact expiry and plan any extension, stamping or travel with your employer's immigration counsel.</li><li>Keep working only within the terms of your authorized US employment and maintain lawful status.</li><li>Canadian PR does not guarantee US admission or authorize work in the United States.</li></ul>
+<h3>If you move to Canada but continue working for a US employer</h3>
+<ul><li>Working remotely for a US employer while physically in Canada can have Canadian tax, payroll, employment-law, benefits, data/security and corporate-tax implications.</li><li>Canadian work experience for CRS purposes is generally based on working while physically in Canada for a Canadian employer; remote work from Canada for a US employer should not automatically be treated as Canadian work experience. IRCC's current CRS page describes Canadian work experience as work for a Canadian employer in Canada and says remote work counts if physically in Canada — check the precise employer/location conditions.</li><li>Before relocating, obtain advice from the US employer, Canadian tax professional and immigration counsel about payroll, withholding, permanent-establishment exposure, social security and work authorization.</li><li>Do not assume that living outside the US while holding an H-1B petition preserves the ability to re-enter or continue working in the US under the same arrangement. Get advice based on the exact petition, employment and travel plan.</li></ul>
+<p><strong>Practical approach:</strong> Continue your US employment while completing the Canadian process only if your H-1B remains valid and your US employment arrangement remains compliant. Before moving, coordinate the Canadian landing date with the employer and both countries' tax/immigration advice.</p>
+</section>
+
+<section id="residency">
+<h2>16. Canadian PR residency obligation — critical for your 2–3 year plan</h2>
+<p>Obtaining PR is not the end of the planning. To keep PR status, you generally need to satisfy the residency obligation of at least <strong>730 days in Canada in each applicable five-year period</strong>. The days do not need to be consecutive.</p>
+<h3>What this means for your plan</h3>
+<ul><li>If you become a PR and remain in the United States for 2–3 years, you may have limited time left to accumulate the required 730 days.</li><li>For a new PR who has been a PR for less than five years, the test is whether they can still meet 730 days within the first five years after becoming a PR.</li><li>Ordinary time working and living in the United States does not count as time physically present in Canada.</li><li>Some time abroad can count in specific statutory situations, such as accompanying a Canadian-citizen spouse or full-time employment by a qualifying Canadian business/government. Ordinary US employment does not meet that exception merely because the employer is US-based.</li><li>Track all entries and exits and retain travel records, tickets, passport stamps, leases, employment and tax evidence.</li></ul>
+<div class="callout warning"><strong>Timing example:</strong> If you land as a PR and then wait almost three years before moving, you may have only about two years remaining in the initial five-year period to meet 730 days. That is a tight schedule with little room for extended travel. A move earlier than year three is safer if your intention is to keep PR.</div>
+<p>PR card expiry is not itself the same as loss of PR status, but a PR card is generally needed for commercial travel back to Canada. If outside Canada without a valid PR card, you may need a Permanent Resident Travel Document (PRTD) to board commercial transport. The underlying residency obligation still applies.</p>
+<h3>Citizenship later</h3>
+<p>Canadian citizenship generally requires 1,095 days of physical presence in Canada during the relevant five-year eligibility period, along with other requirements. PR status alone does not make you a citizen and time spent living in the US normally does not count toward physical presence.</p>
+<p>Sources: <a href="https://laws-lois.justice.gc.ca/eng/acts/i-2.5/section-28.html" target="_blank" rel="noopener">Immigration and Refugee Protection Act, section 28</a> · <a href="https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=727&top=10" target="_blank" rel="noopener">IRCC — 730-day residency rule</a> · <a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/who.html" target="_blank" rel="noopener">Citizenship physical-presence requirement</a>.</p>
+</section>
+
+<section id="timeline">
+<h2>17. Recommended action plan</h2>
+<p>Because the marriage is planned soon and both of you intend to relocate together, prepare the joint-accompanying route while preserving the ability to compare both people as principal applicant.</p>
+<table><tr><th>When</th><th>Action</th><th>Why it matters</th></tr>
+<tr><td>Now — Dec 2026</td><td>Confirm exact age/date of birth, passport details, H-1B I-797/I-94 dates, all employment dates, hours and NOC duties.</td><td>Removes assumptions from the eligibility and CRS model.</td></tr>
+<tr><td>Now — Dec 2026</td><td>Start ECA process for both Master's degrees.</td><td>Needed to claim foreign education points; both ECAs help compare principal-applicant options.</td></tr>
+<tr><td>Now — Dec 2026</td><td>Book IELTS General Training preparation for both; target CLB 9 in each ability.</td><td>Language is a major CRS and FSW factor; spouse language can add points in Scenario 3.</td></tr>
+<tr><td>Jan/Feb 2027</td><td>Complete North Carolina marriage process if proceeding; obtain certified marriage certificate.</td><td>Creates the legal evidence needed to declare married status.</td></tr>
+<tr><td>After marriage</td><td>Choose accompanying vs non-accompanying based on genuine relocation plan; if both intend to move together, prepare Scenario 3.</td><td>Marital and accompanying status must be accurate.</td></tr>
+<tr><td>After ECA + IELTS</td><td>Verify NOC and work reference letters; calculate FSW 67 points and current CRS using IRCC's live tools.</td><td>Replace all illustrative estimates with verified inputs.</td></tr>
+<tr><td>Before profile submission</td><td>Prepare settlement-fund bank letters, police-certificate plan, civil documents and travel history.</td><td>Reduces delays after ITA.</td></tr>
+<tr><td>After ITA</td><td>Submit complete PR application within the IRCC deadline shown in the account (currently 60 days).</td><td>Incomplete or late applications can be rejected.</td></tr>
+<tr><td>Before COPR expiry</td><td>Plan landing and the first five-year residency calendar.</td><td>Must be able to meet 730 days in Canada.</td></tr>
+<tr><td>Before relocation</td><td>Coordinate H-1B, employer remote-work permission, US tax and Canadian tax/payroll advice.</td><td>PR does not replace US immigration or cross-border tax planning.</td></tr></table>
+<h3>Which spouse should be principal applicant?</h3>
+<p>Do not assume the husband must be the principal applicant. Once both ECAs and language results are available, calculate a complete CRS profile for each spouse as principal applicant with the other accompanying. Compare age on the relevant date, exact ECA outcome, each IELTS skill, eligible work experience and any additional points. Use the stronger, fully documented profile.</p>
+</section>
+
+<section id="documents">
+<h2>18. Document checklist</h2>
+<h3>Principal applicant</h3>
+<ul class="checklist"><li>Valid passport and identity documents.</li><li>US Master's diploma, transcripts and ECA report/reference number.</li><li>IELTS General Training Test Report Form, valid for the relevant dates.</li><li>Detailed reference letters from both US employers.</li><li>Offer letters, employment agreements, pay statements, W-2/tax records and other work evidence.</li><li>Personal history, address history and travel history for the required periods.</li><li>Police certificates for countries/periods required by IRCC.</li><li>Immigration medical examination when instructed/required.</li><li>Proof-of-funds bank letters and supporting statements.</li><li>Birth certificate and any other civil documents required by the personalized checklist.</li></ul>
+<h3>Accompanying wife — Scenario 3</h3>
+<ul class="checklist"><li>Passport and identity documents.</li><li>Certified North Carolina marriage certificate.</li><li>US Master's diploma, transcripts and ECA.</li><li>IELTS General Training result.</li><li>Work history and supporting documents if requested/needed for profile details.</li><li>Police certificates and medical examination as required.</li><li>Evidence of access to joint or spouse-held funds, if relevant.</li></ul>
+<h3>Non-accompanying wife — Scenario 2</h3>
+<ul class="checklist"><li>Declare spouse and provide marriage/civil identity details.</li><li>Complete required medical examination and other IRCC-required checks.</li><li>Provide any police certificates or documents requested by IRCC.</li><li>Include spouse in family-size calculation for proof of funds.</li><li>Keep copies of the records showing she was declared and examined.</li></ul>
+</section>
+
+<section id="risks">
+<h2>19. Risks, open questions and items to verify</h2>
+<ol>
+<li><strong>CRS scoring changes:</strong> IRCC updated the CRS system effective 3 November 2026, including the Labour Market Integration factor. The calculations here assume zero points for that factor. Recalculate immediately before profile creation.</li>
+<li><strong>Age:</strong> CRS age points can change at age 30. Your current age is 29; the date your profile is assessed matters.</li>
+<li><strong>ECA outcome:</strong> A US Master's title does not guarantee a Canadian Master's equivalency.</li>
+<li><strong>IELTS results:</strong> CLB 9 must be achieved in every skill, not by overall average.</li>
+<li><strong>Work duties:</strong> Senior Software Engineer title alone does not establish NOC 21231. Review duties and the NOC lead statement/main duties.</li>
+<li><strong>Continuous work:</strong> Confirm one continuous qualifying year in the selected primary NOC and no disqualifying gaps or hours shortfalls.</li>
+<li><strong>Marriage date:</strong> The date you legally marry determines when you must report married status. Update the profile/application after marriage.</li>
+<li><strong>Spouse non-accompanying:</strong> This still requires declaration and applicable medical/background checks; future sponsorship may be affected if not properly declared/examined.</li>
+<li><strong>Proof of funds:</strong> Check the latest IRCC minimum when applying; current webpage still displays the July 7, 2025 amounts.</li>
+<li><strong>Draw cut-offs:</strong> CRS score does not guarantee an invitation. Draw type, category eligibility and cut-off can change.</li>
+<li><strong>H-1B:</strong> Verify current petition and I-94 dates; Canadian PR does not extend US status.</li>
+<li><strong>PR residency:</strong> A 2–3 year delay before moving can make the 730-day obligation difficult. Plan the landing date and move timeline before accepting PR.</li>
+</ol>
+<div class="callout warning"><strong>Professional review recommended:</strong> Before submitting an Express Entry profile or PR application—especially if marriage occurs after an ITA or if wife is marked non-accompanying—have a licensed Canadian immigration lawyer or Regulated Canadian Immigration Consultant (RCIC) review the exact facts. For H-1B and cross-border work, consult your US immigration counsel and tax professionals separately.</div>
+</section>
+
+<section id="sources">
+<h2>20. Official sources and reference links</h2>
+<p>The report uses official Canadian government, IELTS and Mecklenburg County / North Carolina court information available on 16 December 2026. Always open the live pages again before filing, because requirements, fees and forms may change.</p>
+<ol class="source-list">
+<li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/check-score/crs-criteria.html" target="_blank" rel="noopener">IRCC — Comprehensive Ranking System criteria</a> (includes spouse/non-accompanying scoring and November 3, 2026 changes).</li>
+<li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/who-can-apply/federal-skilled-workers.html" target="_blank" rel="noopener">IRCC — Federal Skilled Worker Program</a> (minimum requirements and 67-point selection grid).</li>
+<li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/education-assessment.html" target="_blank" rel="noopener">IRCC — Educational Credential Assessment</a>.</li>
+<li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/documents/proof-funds.html" target="_blank" rel="noopener">IRCC — Proof of funds</a> (family size and published minimum amounts).</li>
+<li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/immigrate-canada/express-entry/apply-permanent-residence.html" target="_blank" rel="noopener">IRCC — Apply for permanent residence</a> (family-member declaration, medicals, documents and application deadline).</li>
+<li><a href="https://laws-lois.justice.gc.ca/eng/acts/i-2.5/section-28.html" target="_blank" rel="noopener">Justice Laws — Immigration and Refugee Protection Act, section 28</a> (730-day residency obligation and exceptions).</li>
+<li><a href="https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=727&top=10" target="_blank" rel="noopener">IRCC Help Centre — 730-day residency obligation</a>.</li>
+<li><a href="https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/adult-minor/who.html" target="_blank" rel="noopener">IRCC — Citizenship physical-presence requirement</a>.</li>
+<li><a href="https://www.ielts.org/take-a-test/test-types/ielts-general-training-test" target="_blank" rel="noopener">IELTS — General Training test format</a>.</li>
+<li><a href="https://www.ielts.org/organisations/ielts-for-organisations/compare-ielts" target="_blank" rel="noopener">IELTS — Compare IELTS and CLB scores</a>.</li>
+<li><a href="https://deeds.mecknc.gov/Services/Marriage-Licenses" target="_blank" rel="noopener">Mecklenburg County Register of Deeds — Marriage licences</a>.</li>
+<li><a href="https://deeds.mecknc.gov/Uniform-Fee-Schedule" target="_blank" rel="noopener">Mecklenburg County Register of Deeds — Fee schedule</a>.</li>
+<li><a href="https://www.nccourts.gov/locations/mecklenburg-county/mecklenburg-county-courthouse" target="_blank" rel="noopener">North Carolina Judicial Branch — Mecklenburg County Courthouse and wedding appointments</a>.</li>
+</ol>
+</section>
+
+<section id="end-to-end">
+<h2>21. End-to-end sequence — from the first step to becoming established in Canada</h2>
+<p class="lead">Use this as the master sequence. Complete the steps in order, and do not submit an Express Entry profile until the key eligibility details and test/ECA information are confirmed.</p>
+<div class="callout success"><strong>Recommended route based on your stated plan:</strong> If you legally marry in January/February 2027 and both intend to immigrate together, prepare Scenario 3 (married, wife accompanying). If the marriage has not legally taken place yet, remain truthful about your current status and update IRCC after the marriage.</div>
+<h3>Phase A — Confirm your route and eligibility</h3>
+<ol>
+<li><strong>Decide the intended applicant arrangement.</strong> Compare the three scenarios and decide whether the wife will accompany. If both intend to move together, plan for an accompanying-spouse application. Also calculate each spouse as a possible principal applicant once their results are available.</li>
+<li><strong>Confirm the immigration program.</strong> Assess Federal Skilled Worker eligibility, including the one-year continuous skilled-work requirement, eligible TEER category, language minimum and settlement funds.</li>
+<li><strong>Choose the correct NOC based on actual duties.</strong> Compare your job responsibilities with NOC 21231 and 21232. Do the same for your wife's occupation if relevant. Do not decide from job titles alone.</li>
+<li><strong>Build a complete employment timeline.</strong> Record each employer, job title, dates, weekly hours, salary, duties and any gaps. Identify one continuous qualifying year in the primary occupation and check that overlapping periods are not double-counted.</li>
+</ol>
+<h3>Phase B — Obtain the credentials and test results</h3>
+<ol start="5">
+<li><strong>Start your ECA.</strong> Send the required Master's degree documents to an IRCC-designated ECA organization and wait for the final report.</li>
+<li><strong>Start your wife's ECA if she may accompany or be principal applicant.</strong> This supports spouse education points and allows a fair comparison of both profiles.</li>
+<li><strong>Prepare for IELTS General Training.</strong> Target Listening 8.0, Reading 7.0, Writing 7.0 and Speaking 7.0 for CLB 9 in each ability.</li>
+<li><strong>Take IELTS and verify each skill's CLB level.</strong> Do not use the overall band score as a substitute for checking all four individual abilities. Your wife should also take an approved test if you plan to claim her language points or FSW adaptability points.</li>
+</ol>
+<h3>Phase C — Complete marriage and civil-status documentation</h3>
+<ol start="9">
+<li><strong>Complete the North Carolina marriage process, if proceeding.</strong> Apply for the licence, attend the Register of Deeds appointment, complete the civil ceremony within the licence validity period and follow the county's recording procedure.</li>
+<li><strong>Obtain certified marriage certificates.</strong> Keep certified copies and clear colour scans. Use the actual legal marriage date consistently in all immigration forms.</li>
+<li><strong>Update the intended application arrangement.</strong> If married and both are immigrating, prepare the accompanying-spouse route. If a profile already exists, update the marital status and spouse details promptly in accordance with the stage of the process.</li>
+</ol>
+<h3>Phase D — Assemble evidence and calculate your scores</h3>
+<ol start="12">
+<li><strong>Collect employer reference letters.</strong> Obtain detailed letters from both employers, showing duties, dates, hours, salary, employment status and employer contact details. Add contracts, pay statements, W-2/tax evidence and other supporting records.</li>
+<li><strong>Prepare identity and personal-history records.</strong> Check passports, birth certificates, address history, travel history, personal history and civil-status records for consistency.</li>
+<li><strong>Prepare the settlement-fund evidence.</strong> Obtain bank letters and statements. Use family size one only if genuinely single; use family size two once married, including when the spouse is non-accompanying.</li>
+<li><strong>Calculate the FSW selection score.</strong> Confirm that you reach at least 67/100 using the actual ECA, IELTS and work evidence.</li>
+<li><strong>Calculate CRS using the current IRCC calculator.</strong> Calculate both spouses as potential principal applicants if appropriate. Include spouse points only where the spouse is accompanying and the required ECA/test results are valid.</li>
+<li><strong>Check current draw eligibility and category criteria.</strong> Review the current Express Entry program/category rules and draw history. A calculated CRS score does not guarantee an invitation.</li>
+</ol>
+<h3>Phase E — Create the Express Entry profile</h3>
+<ol start="18">
+<li><strong>Create or update the online profile.</strong> Enter accurate personal, education, language, work, family and marital information. Use the ECA and language-test reference details exactly as issued.</li>
+<li><strong>Declare every family member accurately.</strong> If married, include your wife whether accompanying or non-accompanying. Never omit a spouse or dependent child.</li>
+<li><strong>Submit the profile and check the pool details.</strong> Save a copy of the profile information and monitor the account for messages, profile expiry or changes to eligibility.</li>
+<li><strong>Update changes immediately.</strong> Report changes such as marriage, birth of a child, new language results, new education, work changes or changes to accompanying status. Recheck the CRS and ITA eligibility after any material change.</li>
+</ol>
+<h3>Phase F — After receiving an Invitation to Apply (ITA)</h3>
+<ol start="22">
+<li><strong>Review the ITA and deadline.</strong> Read the invitation and personalized document checklist in your IRCC account. The current submission window is generally 60 days; follow the exact deadline shown in your account.</li>
+<li><strong>Complete the PR application forms.</strong> Enter detailed address, travel, personal and employment history without unexplained gaps. Ensure the forms agree with the Express Entry profile and supporting documents.</li>
+<li><strong>Obtain police certificates.</strong> Follow IRCC's country-specific instructions for you and each family member who must provide them.</li>
+<li><strong>Complete immigration medical examinations.</strong> Follow IRCC's current medical instructions for the principal applicant and all family members, including non-accompanying family members where required.</li>
+<li><strong>Upload the supporting documents.</strong> Include ECA reports, language results, employment letters, funds evidence, civil documents, marriage certificate and all other items requested.</li>
+<li><strong>Pay the required fees and submit before the deadline.</strong> Save the electronic submission confirmation and a full copy of the submitted application.</li>
+</ol>
+<h3>Phase G — Processing and decision</h3>
+<ol start="28">
+<li><strong>Monitor the IRCC account and email.</strong> Respond to additional document requests, biometrics instructions, medical follow-ups or clarification requests within the stated deadlines.</li>
+<li><strong>Keep your circumstances and documents current.</strong> Tell IRCC about marriage, childbirth, divorce, changes to accompanying family members or other material changes before the application is finalized.</li>
+<li><strong>Receive the final decision and COPR instructions.</strong> If approved, check all names, dates of birth, passport details and expiry dates carefully. Follow the exact instructions for your case.</li>
+</ol>
+<h3>Phase H — Become a permanent resident and protect the status</h3>
+<ol start="31">
+<li><strong>Plan the first landing/PR confirmation before COPR expiry.</strong> Arrange travel and complete the landing or confirmation process exactly as instructed by IRCC.</li>
+<li><strong>Provide a Canadian mailing address for the PR card, if eligible and requested.</strong> If you leave Canada before receiving the PR card, understand that you may need a PRTD to return by commercial transport.</li>
+<li><strong>Set up your Canadian life and records.</strong> Arrange housing, provincial health coverage when eligible, banking, tax matters, employment arrangements and other settlement tasks.</li>
+<li><strong>Track days physically present in Canada.</strong> Keep a travel log and supporting evidence. You generally need at least 730 days in Canada in each five-year period to maintain PR, subject to the limited statutory exceptions.</li>
+<li><strong>Coordinate any US-to-Canada work transition.</strong> Before working remotely from Canada for a US employer or moving permanently, obtain advice on Canadian payroll/tax, employer compliance and your US H-1B travel/status position.</li>
+</ol>
+<div class="callout warning"><strong>Do not skip the post-approval planning.</strong> Your intended move is 2–3 years away, but the PR residency clock starts when you become a permanent resident. Work out the 730-day plan before completing your first landing, not after spending several years outside Canada.</div>
+<div class="callout"><strong>Final checkpoint before profile submission:</strong> (1) correct marital status, (2) correct accompanying selection, (3) valid ECA(s), (4) valid IELTS result(s), (5) qualifying NOC and one continuous year, (6) at least 67 FSW points, (7) sufficient funds for the correct family size, and (8) accurate family-member disclosure.</div>
+</section>
+
+<footer>Prepared for personal planning · 16 December 2026 · This report is informational, not legal advice or a guarantee of eligibility or approval.</footer>
+</main>
+<script>
+const links=[...document.querySelectorAll('.sidebar nav a')];
+const sections=links.map(a=>document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const observer=new IntersectionObserver(entries=>{entries.forEach(entry=>{if(entry.isIntersecting){links.forEach(a=>a.classList.toggle('active',a.getAttribute('href')==='#'+entry.target.id));}})},{rootMargin:'-15% 0px -75% 0px'});
+sections.forEach(s=>observer.observe(s));
+</script>
+</body>
+</html>
