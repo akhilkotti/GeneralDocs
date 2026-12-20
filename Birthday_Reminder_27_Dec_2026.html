@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#8b1e3f">
+  <title>Birthday Celebration Reminder</title>
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; min-height: 100%; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    body {
+      min-height: 100vh; min-height: 100svh; display: grid; place-items: center;
+      padding: 20px; color: white; text-align: center;
+      background: linear-gradient(135deg, #8b1e3f, #d35400, #7b2cbf);
+      background-size: 300% 300%; animation: celebration 9s ease infinite;
+    }
+    @keyframes celebration {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    .panel {
+      width: min(100%, 560px); padding: clamp(24px, 6vw, 42px) 22px;
+      border: 1px solid rgba(255,255,255,.28); border-radius: 26px;
+      background: rgba(20, 10, 25, .25); backdrop-filter: blur(10px);
+      box-shadow: 0 18px 55px rgba(0,0,0,.25);
+    }
+    .eyebrow { font-size: .82rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    .emoji { font-size: 2.6rem; margin: 12px 0; }
+    h1 { font-size: clamp(1.9rem, 7vw, 3rem); line-height: 1.12; margin: 10px 0 16px; }
+    .telugu { font-size: clamp(1.45rem, 5vw, 2.1rem); font-weight: 800; line-height: 1.5; margin: 12px 0; }
+    .name { font-size: clamp(1.15rem, 4vw, 1.55rem); line-height: 1.6; font-weight: 700; }
+    .details { margin: 24px 0; padding: 18px 12px; border-top: 1px solid rgba(255,255,255,.35); border-bottom: 1px solid rgba(255,255,255,.35); }
+    .date { font-size: clamp(1.45rem, 5vw, 2rem); font-weight: 900; }
+    .venue { font-size: 1.12rem; line-height: 1.6; margin-top: 10px; }
+    .message { font-size: 1.08rem; line-height: 1.6; }
+    button {
+      width: min(100%, 320px); border: 0; border-radius: 999px; padding: 17px 24px;
+      margin-top: 24px; background: #fff; color: #7b1738; font-size: 1.05rem;
+      font-weight: 900; letter-spacing: .08em; cursor: pointer;
+      box-shadow: 0 8px 22px rgba(0,0,0,.22);
+    }
+    button:focus-visible { outline: 4px solid #ffe08a; outline-offset: 4px; }
+    .small { margin-top: 18px; font-size: .8rem; opacity: .85; }
+    .dismissed { display: none; }
+    .thanks { font-size: clamp(1.6rem, 6vw, 2.2rem); font-weight: 800; }
+    @media (prefers-reduced-motion: reduce) { body { animation: none; } }
+  </style>
+</head>
+<body>
+  <main class="panel" id="reminder">
+    <div class="eyebrow">A Special Family Reminder</div>
+    <div class="emoji" aria-hidden="true">🎉 🥳 🎂</div>
+    <h1>Birthday Celebration</h1>
+    <div class="telugu">80 వసంతాల వేడుక</div>
+    <div class="name">బాచు సత్యవతి గారి 80వ పుట్టినరోజు వేడుక</div>
+    <section class="details">
+      <div class="date">27 December 2026</div>
+      <div class="venue"><strong>Venue</strong><br>Dwaraka Residency, Poranki</div>
+    </section>
+    <p class="message">We warmly invite you to join us with your family and make this special occasion memorable. ❤️</p>
+    <button type="button" id="dismiss">DISMISS</button>
+    <div class="small">Please join us for the celebration!</div>
+  </main>
+  <main class="panel dismissed" id="thanks" aria-live="polite">
+    <div class="emoji" aria-hidden="true">❤️ 🙏</div>
+    <div class="thanks">Thank you!</div>
+    <p class="message">We look forward to celebrating together.</p>
+  </main>
+  <script>
+    document.getElementById('dismiss').addEventListener('click', function () {
+      document.getElementById('reminder').classList.add('dismissed');
+      document.getElementById('thanks').classList.remove('dismissed');
+      document.body.style.animation = 'none';
+      document.body.style.background = '#315c45';
+    });
+  </script>
+</body>
+</html>
