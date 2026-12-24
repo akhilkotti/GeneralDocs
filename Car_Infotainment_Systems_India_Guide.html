@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="India-focused comparison of Android car infotainment systems, features, brands, indicative prices and buying advice.">
+<title>Car Infotainment Systems in India | Brand & Feature Guide</title>
+<style>
+:root{
+  --bg:#f4f7fb;--surface:#fff;--ink:#182230;--muted:#64748b;--line:#e2e8f0;
+  --nav:#101d32;--nav2:#1b2c47;--accent:#2563eb;--accent-soft:#eaf1ff;
+  --green:#0f766e;--shadow:0 12px 32px rgba(15,23,42,.07);--radius:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:26px}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.65 Inter,Segoe UI,Arial,sans-serif}
+a{color:inherit}
+.layout{min-height:100vh}
+.sidebar{
+  position:fixed;inset:0 auto 0 0;width:264px;padding:28px 18px;
+  background:linear-gradient(180deg,var(--nav),#0c1728);color:#e5edf8;
+  overflow-y:auto;z-index:5
+}
+.brandmark{display:flex;align-items:center;gap:11px;padding:0 10px 24px;border-bottom:1px solid #ffffff20}
+.mark{width:38px;height:38px;border-radius:12px;background:#3478f6;display:grid;place-items:center;font-weight:800;color:white;font-size:19px}
+.brandmark strong{display:block;font-size:15px;letter-spacing:.2px}
+.brandmark small{display:block;color:#a9b8ce;font-size:11px;margin-top:2px}
+.nav-label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#8fa2bd;font-weight:700;margin:24px 10px 9px}
+nav a{display:flex;align-items:center;gap:10px;padding:9px 11px;margin:3px 0;border-radius:9px;text-decoration:none;color:#d5dfed;font-size:13px;transition:.2s}
+nav a:hover{background:#ffffff12;color:white}
+.nav-dot{width:7px;height:7px;border-radius:50%;background:#6f91c5;flex:none}
+.nav-note{margin:24px 8px 0;padding:13px;border:1px solid #ffffff20;border-radius:12px;color:#aebdd1;font-size:11px;line-height:1.5}
+.main{margin-left:264px;max-width:1250px;padding:38px 46px 70px}
+.hero{
+  background:linear-gradient(120deg,#12233e,#244b83);color:#fff;border-radius:22px;
+  padding:38px 40px;box-shadow:var(--shadow);position:relative;overflow:hidden
+}
+.hero:after{content:"";position:absolute;width:280px;height:280px;border:1px solid #ffffff20;border-radius:50%;right:-80px;top:-115px;box-shadow:0 0 0 32px #ffffff08,0 0 0 65px #ffffff05}
+.eyebrow{text-transform:uppercase;letter-spacing:1.7px;font-size:11px;color:#b9d0f4;font-weight:700}
+h1{font-size:clamp(28px,4vw,43px);line-height:1.13;letter-spacing:-1.1px;margin:12px 0}
+.hero p{max-width:720px;color:#dce8f8;margin:12px 0 0;font-size:15px}
+.hero-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}
+.tag{font-size:11px;padding:6px 10px;border-radius:30px;background:#ffffff16;border:1px solid #ffffff25;color:#f2f7ff}
+section{margin-top:38px}
+.section-head{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:16px}
+h2{font-size:24px;letter-spacing:-.5px;margin:0}
+h3{font-size:18px;margin:0 0 9px}
+.sub{color:var(--muted);font-size:13px;margin:5px 0 0}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:0 4px 15px rgba(15,23,42,.025)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.feature{display:flex;gap:13px}
+.feature-icon{width:39px;height:39px;display:grid;place-items:center;border-radius:11px;background:var(--accent-soft);color:var(--accent);font-size:19px;flex:none}
+.feature p{margin:3px 0 0;color:var(--muted);font-size:13px}
+.brand-section{scroll-margin-top:24px}
+.brand-title{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.brand-number{width:34px;height:34px;border-radius:10px;background:#e8efff;color:#2459b5;display:grid;place-items:center;font-weight:800}
+.brand-title h2{font-size:23px}
+.pill{display:inline-block;border-radius:30px;padding:4px 9px;font-size:10px;font-weight:700;letter-spacing:.3px;background:#e8f7f3;color:#08735f;margin-left:8px;vertical-align:middle}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{text-align:left;background:#f7f9fc;color:#526176;font-weight:700;font-size:11px;text-transform:uppercase;letter-spacing:.5px}
+th,td{padding:12px 13px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:last-child td{border-bottom:0}
+td:first-child{font-weight:650;color:#1e293b}
+.price{font-weight:750;color:#174ea6;white-space:nowrap}
+.brand-summary{margin-top:15px;padding:13px 15px;background:#f7faff;border-left:3px solid #4b82e8;border-radius:8px;font-size:13px;color:#40516a}
+.brand-summary strong{color:#1b355c}
+.no-price{color:#7b8797;font-style:italic}
+.comparison{overflow-x:auto}
+.comparison table{min-width:720px}
+.yes{color:#087b63;font-weight:650}.partial{color:#9a6700}.no{color:#64748b}
+.callout{padding:17px 19px;border-radius:13px;background:#fff8e9;border:1px solid #f4dfad;color:#684d14;font-size:13px}
+.callout strong{color:#513b0e}
+.checklist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.check{background:#fff;border:1px solid var(--line);border-radius:11px;padding:12px 14px;font-size:13px}
+.check b{display:block;margin-bottom:3px}
+.recommend{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.rec{border:1px solid var(--line);background:#fff;border-radius:14px;padding:17px}
+.rec .label{font-size:10px;text-transform:uppercase;letter-spacing:1px;color:#64748b;font-weight:750}
+.rec h3{margin:6px 0;font-size:17px}
+.rec p{margin:0;color:var(--muted);font-size:12px}
+.rec .rec-price{margin-top:10px;font-weight:750;color:#174ea6}
+footer{margin-top:42px;padding:20px 4px;border-top:1px solid var(--line);color:#718096;font-size:11px}
+.mobile-top{display:none}
+@media(max-width:900px){
+ .sidebar{width:220px}.main{margin-left:220px;padding:28px 25px 55px}
+}
+@media(max-width:680px){
+ .sidebar{position:relative;width:auto;height:auto;padding:13px 14px;overflow:visible}
+ .brandmark{padding:0 4px 12px}.nav-label{margin:13px 4px 6px}
+ nav{display:flex;overflow-x:auto;gap:4px;padding-bottom:2px}
+ nav a{white-space:nowrap;padding:7px 9px;font-size:12px}
+ .nav-dot{display:none}.nav-note{display:none}
+ .main{margin:0;padding:18px 14px 40px}
+ .hero{padding:27px 22px;border-radius:17px}
+ .grid,.checklist,.recommend{grid-template-columns:1fr}
+ .section-head{display:block}
+ h2{font-size:21px}
+ .card{padding:16px}
+ th,td{padding:10px 9px}
+}
+@media print{
+ .sidebar{display:none}.main{margin:0;max-width:none;padding:0}
+ body{background:white}.hero{box-shadow:none}.card{box-shadow:none;break-inside:avoid}
+ section{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="sidebar">
+  <div class="brandmark">
+    <div class="mark">C</div>
+    <div><strong>Car Infotainment Guide</strong><small>India • Brand comparison</small></div>
+  </div>
+  <div class="nav-label">Navigate brands</div>
+  <nav aria-label="Brand navigation">
+    <a href="#overview"><span class="nav-dot"></span>Overview & key features</a>
+    <a href="#blaupunkt"><span class="nav-dot"></span>Blaupunkt</a>
+    <a href="#nakamichi"><span class="nav-dot"></span>Nakamichi</a>
+    <a href="#onkyo"><span class="nav-dot"></span>Onkyo</a>
+    <a href="#pioneer"><span class="nav-dot"></span>Pioneer</a>
+    <a href="#sony"><span class="nav-dot"></span>Sony</a>
+    <a href="#jbl"><span class="nav-dot"></span>JBL</a>
+    <a href="#comparison"><span class="nav-dot"></span>Feature comparison</a>
+    <a href="#recommendations"><span class="nav-dot"></span>Shortlist & buying checks</a>
+  </nav>
+  <div class="nav-note">Prices and specifications are indicative. Confirm the exact model, included accessories and warranty with an authorised Indian seller before purchase.</div>
+</aside>
+
+<main class="main">
+<header class="hero">
+  <div class="eyebrow">Buyer’s reference • India</div>
+  <h1>Choose the right car infotainment system</h1>
+  <p>A practical comparison of popular brands, model options, indicative prices and the features that matter for music, reverse-camera viewing, screen quality, navigation and everyday driving.</p>
+  <div class="hero-tags">
+    <span class="tag">9–10 inch display</span><span class="tag">Audio & DSP</span><span class="tag">Reverse camera</span><span class="tag">Android Auto / CarPlay</span>
+  </div>
+</header>
+
+<section id="overview">
+  <div class="section-head"><div><h2>1. Features to prioritise</h2><p class="sub">Do not select a unit based only on RAM and storage.</p></div></div>
+  <div class="grid">
+    <div class="card feature"><div class="feature-icon">▣</div><div><h3>Display quality</h3><p>Look for a clear IPS or QLED panel, good brightness and viewing angles. HD is a practical minimum; Full HD or 2K is preferable when genuinely supported by the panel.</p></div></div>
+    <div class="card feature"><div class="feature-icon">◉</div><div><h3>Reverse camera</h3><p>Check automatic switching when reverse gear is selected, AHD camera compatibility, parking guidelines and whether the camera is included in the box.</p></div></div>
+    <div class="card feature"><div class="feature-icon">♫</div><div><h3>Audio performance</h3><p>Prefer DSP, a multi-band equaliser, time alignment, subwoofer output and good-quality RCA pre-outs for future amplifier upgrades.</p></div></div>
+    <div class="card feature"><div class="feature-icon">↔</div><div><h3>Phone connectivity</h3><p>Check wireless Android Auto and Apple CarPlay, Bluetooth, Wi-Fi and GPS. Confirm compatibility with your phone before buying.</p></div></div>
+    <div class="card feature"><div class="feature-icon">⚙</div><div><h3>Processor & memory</h3><p>For a full Android head unit, target at least 4GB RAM / 64GB storage. 6GB / 128GB is a useful upgrade if the processor and software are also good.</p></div></div>
+    <div class="card feature"><div class="feature-icon">⌖</div><div><h3>Installation & vehicle fit</h3><p>Check the fascia, wiring harness, steering-wheel controls, microphone, GPS antenna and whether the unit integrates with the car’s existing camera or sensors.</p></div></div>
+  </div>
+</section>
+
+<section id="blaupunkt" class="brand-section">
+  <div class="brand-title"><div class="brand-number">01</div><h2>Blaupunkt <span class="pill">Strong overall shortlist</span></h2></div>
+  <div class="card">
+    <table>
+      <thead><tr><th>Model</th><th>Features quoted in the comparison</th><th>Indicative price</th></tr></thead>
+      <tbody>
+        <tr><td>Kingston 1100</td><td>9-inch display; IPS; wireless Android Auto / Apple CarPlay</td><td class="price">₹14,780–₹18,880</td></tr>
+        <tr><td>Palm Bay 1000</td><td>9-inch; 4GB / 64GB; octa-core; AHD camera and 360° camera support</td><td class="price">₹23,860</td></tr>
+        <tr><td>San Jose 1000</td><td>9-inch / 10.1-inch variant; Android 13; 4GB / 64GB; 16-band EQ; reverse-camera support</td><td class="price">₹28,830+</td></tr>
+        <tr><td>Santa Rosa 985</td><td>9-inch; 4GB / 64GB; DSP; 16-band EQ; 360° camera support</td><td class="price">₹30,480</td></tr>
+      </tbody>
+    </table>
+    <div class="brand-summary"><strong>Shortlist:</strong> San Jose 1000 for a feature-rich Android platform, or Santa Rosa 985 if audio tuning is a priority. Verify exact panel resolution, RCA voltage and camera bundle for the specific variant.</div>
+  </div>
+</section>
+
+<section id="nakamichi" class="brand-section">
+  <div class="brand-title"><div class="brand-number">02</div><h2>Nakamichi</h2></div>
+  <div class="card">
+    <table>
+      <thead><tr><th>Model</th><th>Features quoted in the comparison</th><th>Indicative price</th></tr></thead>
+      <tbody>
+        <tr><td>NAM5240</td><td>9-inch; 2GB / 32GB; wireless CarPlay / Android Auto; GPS</td><td class="price">₹12,680</td></tr>
+        <tr><td>NAM5360 Pro</td><td>9-inch IPS; 4GB / 64GB; A55 processor; 12-band EQ</td><td class="price">₹15,880</td></tr>
+        <tr><td>NAM5710</td><td>9-inch; 4GB / 64GB; DSP; 360° camera-ready</td><td class="price">₹19,400</td></tr>
+      </tbody>
+    </table>
+    <div class="brand-summary"><strong>Shortlist:</strong> NAM5360 Pro for value, or NAM5710 if DSP and camera expansion are important. Confirm whether the reverse camera is supplied or sold separately.</div>
+  </div>
+</section>
+
+<section id="onkyo" class="brand-section">
+  <div class="brand-title"><div class="brand-number">03</div><h2>Onkyo</h2></div>
+  <div class="card">
+    <table>
+      <thead><tr><th>Model</th><th>Features quoted in the comparison</th><th>Indicative price</th></tr></thead>
+      <tbody>
+        <tr><td>X-QD1160 PRO</td><td>4GB variant; wireless Android Auto / CarPlay; AHD camera support</td><td class="price">₹17,990</td></tr>
+        <tr><td>X-QD1120T PRO</td><td>4GB / 64GB; AHD camera support</td><td class="price">₹19,190</td></tr>
+        <tr><td>X-QD1750</td><td>8GB / 256GB; 2K QLED; DSP; 36-band EQ</td><td class="price">₹58,200</td></tr>
+      </tbody>
+    </table>
+    <div class="brand-summary"><strong>Shortlist:</strong> X-QD1750 is the premium option on paper. Before purchase, verify native panel resolution, processor, camera compatibility, included accessories and local warranty coverage.</div>
+  </div>
+</section>
+
+<section id="pioneer" class="brand-section">
+  <div class="brand-title"><div class="brand-number">04</div><h2>Pioneer</h2></div>
+  <div class="card">
+    <table>
+      <thead><tr><th>Model</th><th>Features quoted in the comparison</th><th>Indicative price</th></tr></thead>
+      <tbody>
+        <tr><td>DMH-AP6650BT</td><td>9-inch; wireless Android Auto / CarPlay; 13-band EQ; 50W × 4 stated output</td><td class="price">₹25,280</td></tr>
+        <tr><td>DMH-AP6850BT</td><td>9-inch; wireless Android Auto / CarPlay; 13-band EQ</td><td class="price">₹26,880</td></tr>
+        <tr><td>DMH-ZF8550BT</td><td>9-inch floating display; 48-bit DSP; 3 RCA pre-outs; wireless connectivity</td><td class="price">₹49,000</td></tr>
+      </tbody>
+    </table>
+    <div class="brand-summary"><strong>Shortlist:</strong> AP6850BT for smartphone integration, or ZF8550BT for more advanced audio control. These are generally smartphone-integrated receivers, not full Android tablets with Play Store app installation. The ZF8550BT was quoted with a 1024 × 600 display, not Full HD.</div>
+  </div>
+</section>
+
+<section id="sony" class="brand-section">
+  <div class="brand-title"><div class="brand-number">05</div><h2>Sony</h2></div>
+  <div class="card">
+    <p>Sony is worth considering when sound quality and dependable smartphone integration matter more than installing Android apps directly on the head unit.</p>
+    <table>
+      <thead><tr><th>Area</th><th>What to check</th></tr></thead>
+      <tbody>
+        <tr><td>Operating system</td><td>Generally not a full Android OS; check the exact receiver.</td></tr>
+        <tr><td>Android Auto / CarPlay</td><td>Supported on selected models; wired or wireless operation varies.</td></tr>
+        <tr><td>Reverse camera</td><td>Supported on selected models; check camera input and trigger wiring.</td></tr>
+        <tr><td>Audio</td><td>Sony sound processing and equaliser features vary by model.</td></tr>
+        <tr><td>Display</td><td>Screen size and native resolution are model-dependent.</td></tr>
+      </tbody>
+    </table>
+    <div class="brand-summary"><strong>Price:</strong> A reliable current Indian retail price for a directly comparable 9-inch Sony unit was not established in the earlier comparison. Ask an authorised dealer for a current model and written quotation.</div>
+  </div>
+</section>
+
+<section id="jbl" class="brand-section">
+  <div class="brand-title"><div class="brand-number">06</div><h2>JBL</h2></div>
+  <div class="card">
+    <p>JBL is especially relevant for upgrading the car’s audio system. Consider its speakers, component speakers, amplifiers and subwoofers alongside a compatible infotainment receiver.</p>
+    <table>
+      <thead><tr><th>Area</th><th>Buying guidance</th></tr></thead>
+      <tbody>
+        <tr><td>Speakers</td><td>Check size, mounting depth, impedance and power handling against your car.</td></tr>
+        <tr><td>Amplifier</td><td>Match the amplifier to speaker impedance and RMS power requirements.</td></tr>
+        <tr><td>Subwoofer</td><td>Check enclosure space and amplifier requirements.</td></tr>
+        <tr><td>Infotainment</td><td>Confirm a specific head-unit model before considering JBL for the main screen.</td></tr>
+      </tbody>
+    </table>
+    <div class="brand-summary"><strong>Price:</strong> No directly comparable current JBL 9-inch Android head-unit price was established in the earlier comparison. JBL is better treated here as an audio-upgrade option.</div>
+  </div>
+</section>
+
+<section id="comparison">
+  <div class="section-head"><div><h2>7. Brand-level feature comparison</h2><p class="sub">Capabilities vary by model and variant. Use this as a screening guide, not a guarantee.</p></div></div>
+  <div class="card comparison">
+    <table>
+      <thead><tr><th>Feature</th><th>Blaupunkt</th><th>Nakamichi</th><th>Onkyo</th><th>Pioneer</th><th>Sony</th></tr></thead>
+      <tbody>
+        <tr><td>Full Android OS</td><td class="yes">Selected</td><td class="yes">Selected</td><td class="yes">Selected</td><td class="partial">Generally no</td><td class="partial">Generally no</td></tr>
+        <tr><td>Android Auto</td><td class="yes">Selected</td><td class="yes">Selected</td><td class="yes">Selected</td><td class="yes">Selected</td><td class="yes">Selected</td></tr>
+        <tr><td>Wireless CarPlay</td><td class="partial">Selected</td><td class="partial">Selected</td><td class="partial">Selected</td><td class="partial">Selected</td><td class="partial">Selected</td></tr>
+        <tr><td>DSP audio</td><td class="partial">Selected</td><td class="partial">Selected</td><td class="partial">Selected</td><td class="yes">Selected</td><td class="partial">Model-dependent</td></tr>
+        <tr><td>Reverse camera</td><td class="yes">Selected / supported</td><td class="yes">Supported</td><td class="yes">Selected / supported</td><td class="yes">Supported</td><td class="yes">Supported</td></tr>
+        <tr><td>360° camera</td><td class="partial">Selected</td><td class="partial">Selected</td><td class="partial">Selected</td><td class="partial">Model-dependent</td><td class="partial">Model-dependent</td></tr>
+        <tr><td>High-resolution screen</td><td class="partial">Model-dependent</td><td class="partial">Model-dependent</td><td class="yes">2K on quoted premium model</td><td class="partial">Model-dependent</td><td class="partial">Model-dependent</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="recommendations">
+  <div class="section-head"><div><h2>8. Shortlist based on your priorities</h2><p class="sub">Audio quality, reverse-camera viewing and a good screen are the main priorities.</p></div></div>
+  <div class="recommend">
+    <div class="rec"><div class="label">Best overall shortlist</div><h3>Blaupunkt San Jose 1000</h3><p>Android platform, 4GB / 64GB, 16-band EQ and reverse-camera support.</p><div class="rec-price">Approx. ₹28,830+</div></div>
+    <div class="rec"><div class="label">Audio-focused shortlist</div><h3>Blaupunkt Santa Rosa 985</h3><p>DSP and 16-band EQ; check RCA output specifications and camera compatibility.</p><div class="rec-price">Approx. ₹30,480</div></div>
+    <div class="rec"><div class="label">Value shortlist</div><h3>Nakamichi NAM5710</h3><p>4GB / 64GB, DSP and 360° camera-ready features, subject to exact variant.</p><div class="rec-price">Approx. ₹19,400</div></div>
+    <div class="rec"><div class="label">Premium shortlist</div><h3>Onkyo X-QD1750</h3><p>Quoted with 8GB / 256GB, 2K QLED and 36-band EQ.</p><div class="rec-price">Approx. ₹58,200</div></div>
+  </div>
+</section>
+
+<section>
+  <div class="section-head"><div><h2>9. Installation checklist</h2><p class="sub">Ask the installer or seller to confirm these points in writing.</p></div></div>
+  <div class="checklist">
+    <div class="check"><b>Reverse camera</b>Is an AHD 1080p camera included? Does the head unit accept its exact video format?</div>
+    <div class="check"><b>Native resolution</b>What is the physical panel resolution—not just the video playback resolution?</div>
+    <div class="check"><b>Audio outputs</b>Does it have DSP, time alignment, subwoofer output and suitable RCA pre-outs?</div>
+    <div class="check"><b>Vehicle integration</b>Will steering controls, factory microphone, sensors and existing camera work?</div>
+    <div class="check"><b>Phone connectivity</b>Is Android Auto / CarPlay wired or wireless? Is it compatible with your phone?</div>
+    <div class="check"><b>Warranty & service</b>Who provides the warranty, where is service available and what is covered?</div>
+    <div class="check"><b>Installation cost</b>Are fascia, wiring harness, camera, GPS antenna and labour included in the quotation?</div>
+    <div class="check"><b>Boot-up & reliability</b>Ask for a live demonstration, including reverse-camera switching and music playback.</div>
+  </div>
+</section>
+
+<section>
+  <div class="callout"><strong>Important buying note:</strong> All prices in this guide are indicative figures carried over from the earlier comparison, not guaranteed live quotations. Product names, specifications, stock and prices can change. Verify the exact model number and variant with an authorised Indian seller. A 1080p video input does not necessarily mean the screen itself is Full HD.</div>
+</section>
+
+<footer>
+  <strong>Car Infotainment Systems in India — Brand & Feature Guide</strong><br>
+  Prepared as a comparison reference. Final compatibility depends on the car model, year, trim, wiring and selected head-unit variant.
+</footer>
+</main>
+</div>
+</body>
+</html>
