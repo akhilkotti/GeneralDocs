@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="te">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>హృదయపూర్వక కృతజ్ఞతలు | 80 వసంతాల వేడుక</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Noto+Sans+Telugu:wght@400;500;600;700&family=Noto+Serif+Telugu:wght@500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            padding: 18px;
+            background: linear-gradient(135deg, #32101d, #71354b, #3b1424);
+            font-family: "Noto Sans Telugu", "Nirmala UI", sans-serif;
+            color: #39272d;
+        }
+
+        .card {
+            width: min(680px, 100%);
+            padding: clamp(30px, 6vw, 55px);
+            background: linear-gradient(145deg, #fffaf1, #eadbc8);
+            border: 1px solid #bd9653;
+            border-radius: 18px;
+            box-shadow: 0 20px 60px #16071066;
+            text-align: center;
+            position: relative;
+        }
+
+        .card::before {
+            content: "";
+            position: absolute;
+            inset: 9px;
+            border: 1px solid #bd965366;
+            border-radius: 11px;
+            pointer-events: none;
+        }
+
+        .mark {
+            color: #bd9653;
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .recipient {
+            margin: 0 0 12px;
+            color: #64243b;
+            font: 700 19px / 1.7 "Noto Serif Telugu", serif;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+            color: #421629;
+            font: 800 clamp(29px, 6vw, 42px) / 1.6 "Noto Serif Telugu", serif;
+        }
+
+        .occasion {
+            color: #89643a;
+            font: 700 23px "Noto Serif Telugu", serif;
+            margin-top: 4px;
+        }
+
+        .rule {
+            color: #bd9653;
+            margin: 20px auto;
+            font-size: 18px;
+        }
+
+        .body {
+            text-align: left;
+        }
+
+        .salute {
+            color: #64243b;
+            font-weight: 700;
+            font-size: 18px;
+            margin-bottom: 16px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 2.05;
+            margin: 0 0 16px;
+            text-align: justify;
+        }
+
+        .highlight {
+            margin: 21px 0;
+            padding: 17px 14px;
+            border-block: 1px solid #bd9653;
+            background: #fff8ec;
+            color: #4b1b30;
+            font: 700 18px / 2 "Noto Serif Telugu", serif;
+            text-align: center;
+        }
+
+        .sign {
+            margin-top: 22px;
+            text-align: center;
+            color: #64243b;
+            font: 700 17px / 2 "Noto Serif Telugu", serif;
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 9px;
+            }
+
+            .card {
+                padding: 28px 20px;
+            }
+
+            p {
+                text-align: left;
+                font-size: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <main class="card">
+        <div class="mark">❧ ✧ ❧</div>
+
+        <p class="recipient" id="recipient"></p>
+
+        <h1>హృదయపూర్వక కృతజ్ఞతలు</h1>
+
+        <div class="rule">❈</div>
+
+        <section class="body">
+            <p>
+                బాచు సత్యవతి గారి 80 వసంతాల వేడుకకు విచ్చేసి, మీ విలువైన
+                సమయం, ప్రేమాభిమానాలు, ఆప్యాయతను మాతో పంచుకున్న మీ అందరికీ
+                మా హృదయపూర్వక ధన్యవాదాలు.
+            </p>
+
+            <div class="sign">
+                కుటుంబ సభ్యులు
+            </div>
+        </section>
+    </main>
+
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        const name = (params.get("name") || "").trim();
+        const recipient = document.getElementById("recipient");
+
+        // Common names are handled locally, including when this page is opened
+        // directly from a file:// URL.
+        const teluguNames = {
+            "akhil": "అఖిల్",
+            "anil": "అనిల్",
+            "chandu": "చందు",
+            "durga": "దుర్గ",
+            "jagan": "జగన్",
+            "madhava": "మాధవ",
+            "malli babai": "మల్లి బాబాయ్",
+            "pavan": "పవన్",
+            "ramu": "రాము",
+            "sucharitha": "సుచరిత",
+            "vasundara": "వసుంధర",
+            "vani": "వాణి",
+            "vaishnavi": "వైష్ణవి",
+            "radhika": "రాధిక",
+            "subbarao": "సుబ్బారావు",
+            "geeta": "గీత",
+            "satyam": "సత్యం",
+            "lakshmi": "లక్ష్మి",
+            "leela": "లీల",
+            "brahmayya": "బ్రహ్మయ్య",
+            "chinnamma": "చిన్నమ్మ",
+            "chinna": "చిన్న",
+            "raja": "రాజా",
+            "sudhakar": "సుధాకర్",
+            "prasad": "ప్రసాద్",
+            "anjana": "అంజన",
+            "ramana": "రమణ",
+            "reddiyya": "రెడ్డయ్య",
+            "roopa": "రూప",
+            "subbaramayya": "సుబ్బరామయ్య",
+            "bhaskar": "భాస్కర్",
+            "raji": "రాజి",
+            "sujatha": "సుజాత",
+            "uma": "ఉమ",
+            "vijaya": "విజయ",
+            "bachu satyavathi": "బాచు సత్యవతి",
+            "dwaraka": "ద్వారక",
+            "ranganadh": "రంగనాథ్",
+            "subrahmanyam": "సుబ్రహ్మణ్యం",
+            "ugesh": "యుగేష్",
+            "vijay": "విజయ్",
+            "krupa": "కృప",
+            "satish": "సతీష్",
+            "nani": "నాని",
+            "pedavasu": "పెదవాసు",
+            "rattamma": "రత్తమ్మ",
+            "gopi": "గోపి",
+            "chinatalli": "చినతల్లి",
+            "vasu": "వాసు",
+            "jyoti raju": "జ్యోతి రాజు",
+            "malliswara prasad": "మల్లీశ్వర ప్రసాద్",
+            "rattayya": "రత్తయ్య",
+            "veena": "వీణ",
+            "nandibabu": "నందిబాబు",
+            "lalitha": "లలిత",
+            "latha": "లత",
+            "reddy": "రెడ్డి",
+            "rama": "రమ",
+            "seshu": "శేషు",
+            "karuna": "కరుణ",
+            "pedatalli": "పెదతల్లి",
+            "seetamma": "సీతమ్మ",
+            "mani pinni": "మణి పిన్ని",
+            "pattabhi": "పట్టాభి",
+            "sivaji": "శివాజీ",
+            "bhagyalakshmi": "భాగ్యలక్ష్మి",
+            "rangayya": "రంగయ్య",
+            "ajay": "అజయ్",
+            "chandra mohan": "చంద్ర మోహన్",
+            "kumari": "కుమారి",
+            "hyma": "హైమ",
+            "tulasi": "తులసి",
+            "parvathi": "పార్వతి",
+            "sridevi": "శ్రీదేవి",
+            "baby": "బేబీ"
+        };
+
+        async function showRecipientName() {
+            if (!name) {
+                recipient.remove();
+                return;
+            }
+
+            if (/[ఀ-౿]/.test(name)) {
+                recipient.textContent = `${name} గారు మరియు కుటుంబ సభ్యులకు`;
+                return;
+            }
+
+            const localName = teluguNames[name.toLowerCase()];
+            if (localName) {
+                recipient.textContent = `${localName} గారు మరియు కుటుంబ సభ్యులకు`;
+                return;
+            }
+
+            try {
+                const url = new URL("https://inputtools.google.com/request");
+                url.searchParams.set("text", name);
+                url.searchParams.set("itc", "te-t-i0-und");
+                url.searchParams.set("num", "1");
+
+                const response = await fetch(url);
+                if (!response.ok) throw new Error("Transliteration unavailable");
+
+                const result = await response.json();
+                const teluguName = result?.[0] === "SUCCESS"
+                    ? result?.[1]?.[0]?.[1]?.[0]
+                    : null;
+
+                recipient.textContent = `${teluguName || name} గారు మరియు కుటుంబ సభ్యులకు`;
+            } catch (error) {
+                recipient.textContent = `${name} గారు మరియు కుటుంబ సభ్యులకు`;
+            }
+        }
+
+        showRecipientName();
+    </script>
+</body>
+</html>
